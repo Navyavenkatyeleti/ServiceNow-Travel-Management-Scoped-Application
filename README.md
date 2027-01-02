@@ -14,6 +14,11 @@ Delivered iteratively across **3 Agile Sprints** using isolated story-level Upda
   * `TM_S2_Batch_v1` — Validations, custom states, Flow Designer approvals, rejection comments BR, 24h SLA, email notifications
   * `TM_S3_Batch_v1` — Service Portal Record Producer, Catalog UI Policy, empty-Manager fallback logic, Platform Analytics visualizations & Dashboard
 
+ ## Practice Lab & Documentation
+- [Sprints Playbook (Sprints 1–3)](docs/SPRINTS_PLAYBOOK.md)
+- [Import & Update Set Batching Guide](docs/IMPORT_AND_BATCHING.md)
+- [Troubleshooting Guide](docs/TROUBLESHOOTING.md)
+
 ```text
 [Service Portal /sp] → Record Producer ("Submit a Travel Request") + Catalog UI Policy
         │
