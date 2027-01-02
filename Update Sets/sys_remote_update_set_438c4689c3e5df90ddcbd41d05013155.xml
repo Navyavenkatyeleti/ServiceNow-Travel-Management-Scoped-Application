@@ -1,0 +1,1147 @@
+<?xml version="1.0" encoding="UTF-8"?><unload unload_date="2027-01-01 11:45:38">
+<sys_remote_update_set action="INSERT_OR_UPDATE">
+<application display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</application>
+<application_name>Travel Management</application_name>
+<application_scope>x_2348740_travel_0</application_scope>
+<application_version>1.0.0</application_version>
+<collisions/>
+<commit_date/>
+<deleted/>
+<description/>
+<inserted/>
+<name>TM_S3_Batch_v1</name>
+<origin_sys_id/>
+<parent display_value=""/>
+<release_date/>
+<remote_base_update_set display_value="TM_S3_Batch_v1">438c4689c3e5df90ddcbd41d05013155</remote_base_update_set>
+<remote_parent_id/>
+<remote_sys_id>b3bb06c5c3e5df90ddcbd41d050131b0</remote_sys_id>
+<state>loaded</state>
+<summary/>
+<sys_class_name>sys_remote_update_set</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2027-01-01 11:45:37</sys_created_on>
+<sys_id>438c4689c3e5df90ddcbd41d05013155</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2027-01-01 11:45:37</sys_updated_on>
+<update_set display_value=""/>
+<update_source display_value=""/>
+<updated/>
+</sys_remote_update_set>
+<sys_remote_update_set action="INSERT_OR_UPDATE">
+<application display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</application>
+<application_name>Travel Management</application_name>
+<application_scope>x_2348740_travel_0</application_scope>
+<application_version>1.0.0</application_version>
+<collisions/>
+<commit_date/>
+<deleted/>
+<description/>
+<inserted/>
+<name>TM_S3_Batch_v1</name>
+<origin_sys_id/>
+<parent display_value=""/>
+<release_date/>
+<remote_base_update_set display_value="TM_S3_Batch_v1">438c4689c3e5df90ddcbd41d05013155</remote_base_update_set>
+<remote_parent_id/>
+<remote_sys_id>b3bb06c5c3e5df90ddcbd41d050131b0</remote_sys_id>
+<state>loaded</state>
+<summary/>
+<sys_class_name>sys_remote_update_set</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2027-01-01 11:45:37</sys_created_on>
+<sys_id>438c4689c3e5df90ddcbd41d05013155</sys_id>
+<sys_mod_count>1</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2027-01-01 11:45:37</sys_updated_on>
+<update_set display_value=""/>
+<update_source display_value=""/>
+<updated/>
+</sys_remote_update_set>
+<sys_remote_update_set action="INSERT_OR_UPDATE">
+<application display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</application>
+<application_name>Travel Management</application_name>
+<application_scope>x_2348740_travel_0</application_scope>
+<application_version>1.0.0</application_version>
+<collisions/>
+<commit_date/>
+<deleted/>
+<description/>
+<inserted/>
+<name>TM_S3_US302_Reports_v1</name>
+<origin_sys_id/>
+<parent display_value="TM_S3_Batch_v1">438c4689c3e5df90ddcbd41d05013155</parent>
+<release_date/>
+<remote_base_update_set display_value="TM_S3_Batch_v1">438c4689c3e5df90ddcbd41d05013155</remote_base_update_set>
+<remote_parent_id/>
+<remote_sys_id>295cae14c3619b90ddcbd41d050131ed</remote_sys_id>
+<state>in_hierarchy</state>
+<summary/>
+<sys_class_name>sys_remote_update_set</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2027-01-01 11:45:37</sys_created_on>
+<sys_id>478c4689c3e5df90ddcbd41d05013156</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2027-01-01 11:45:37</sys_updated_on>
+<update_set display_value=""/>
+<update_source display_value=""/>
+<updated/>
+</sys_remote_update_set>
+<sys_remote_update_set action="INSERT_OR_UPDATE">
+<application display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</application>
+<application_name>Travel Management</application_name>
+<application_scope>x_2348740_travel_0</application_scope>
+<application_version>1.0.0</application_version>
+<collisions/>
+<commit_date/>
+<deleted/>
+<description/>
+<inserted/>
+<name>TM_S3_US301_RecordProducer_v1</name>
+<origin_sys_id/>
+<parent display_value="TM_S3_Batch_v1">438c4689c3e5df90ddcbd41d05013155</parent>
+<release_date/>
+<remote_base_update_set display_value="TM_S3_Batch_v1">438c4689c3e5df90ddcbd41d05013155</remote_base_update_set>
+<remote_parent_id/>
+<remote_sys_id>67b226f7c3959790ddcbd41d050131a0</remote_sys_id>
+<state>in_hierarchy</state>
+<summary/>
+<sys_class_name>sys_remote_update_set</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2027-01-01 11:45:37</sys_created_on>
+<sys_id>8b8c8689c3e5df90ddcbd41d05013109</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2027-01-01 11:45:37</sys_updated_on>
+<update_set display_value=""/>
+<update_source display_value=""/>
+<updated/>
+</sys_remote_update_set>
+<sys_remote_update_set action="INSERT_OR_UPDATE">
+<application display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</application>
+<application_name>Travel Management</application_name>
+<application_scope>x_2348740_travel_0</application_scope>
+<application_version>1.0.0</application_version>
+<collisions/>
+<commit_date/>
+<deleted/>
+<description/>
+<inserted/>
+<name>TM_S3_US303_Dashboard_v1</name>
+<origin_sys_id/>
+<parent display_value="TM_S3_Batch_v1">438c4689c3e5df90ddcbd41d05013155</parent>
+<release_date/>
+<remote_base_update_set display_value="TM_S3_Batch_v1">438c4689c3e5df90ddcbd41d05013155</remote_base_update_set>
+<remote_parent_id/>
+<remote_sys_id>8d3a0e05c3e5df90ddcbd41d05013123</remote_sys_id>
+<state>in_hierarchy</state>
+<summary/>
+<sys_class_name>sys_remote_update_set</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2027-01-01 11:45:37</sys_created_on>
+<sys_id>8b8c8689c3e5df90ddcbd41d0501310d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2027-01-01 11:45:37</sys_updated_on>
+<update_set display_value=""/>
+<update_source display_value=""/>
+<updated/>
+</sys_remote_update_set>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</application>
+<category>customer</category>
+<comments/>
+<name>par_visualization_42c44ac9c3a5df90ddcbd41d050131f4</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_visualization"><par_visualization action="INSERT_OR_UPDATE"><active>true</active><certified>false</certified><description>Estimated Cost by Travel Type</description><macroponent display_value="Vertical bar">23051643b7e03010097cb81cde11a910</macroponent><name>Estimated Cost by Travel Type</name><properties>{"selectedElements":[],"chartVariation":"stacked","yAxisPosition":"bottom","yAxisShowGrid":true,"xAxisWrapLabels":false,"xAxisMaxLabelSize":100,"showClosestSeriesOnHover":true,"xAxisTruncationType":"end","yAxisStyle":"clean","showLegend":true,"showLegendValue":false,"legendPosition":"bottom","legendHorizontalAlignment":"center","legendExpandToFit":false,"showDataLabels":false,"dataLabelPosition":"middle","showStackedValues":"none","showOverlappingLabels":false,"showPercentageOfTotalInTooltip":true,"yAxisHidden":false,"xAxisHidden":false,"newReporting":false,"enableAddZerosAtApi":true,"additionalGroupByConfig":[],"showHeader":true,"supportsTableView":true,"showTotalAggregate":false,"showSubAggregate":false,"showFirstGroupAggregate":false,"showSecondGroupAggregate":false,"hideMatrixAggregate":false,"lineClamp":1,"headerTitleAlignment":"start","wrapTitle":false,"showLoadingIndicator":false,"showHeaderSeparator":false,"contextMenuActions":[],"headingLevel":2,"showBorder":true,"bareBorder":false,"telemetry":null,"showDataPassthrough":false,"refreshRequest":"","showAdditionalGroupBySelector":false,"allowAdditionalGroupByPerMetric":false,"dataPassthrough":null,"sortByOrder":"desc","showChange":false,"showChangePercentage":false,"showTarget":false,"showForecast":false,"showForecastRange":false,"showTrend":false,"showConfidenceBand":false,"showGapPercentage":false,"showSparkline":false,"showMetricLabel":false,"showThreshold":false,"showComment":false,"followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableClickAndStay":false,"showDataTable":false,"enableCustomEmptyState":false,"emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","hideDevSettings":false,"configPropModifiers":{},"showMaximumRange":false,"allowChangeDateRange":false,"showDateRangeByDefault":false,"applyDateRange":false,"numberOfPeriods":3,"showAbsolutePeriod":false,"autoAggregatePeriods":false,"scoreType":null,"showChangeFrom":"previous","useCurrentDateForEnd":false,"periodOverPeriod":false,"period":"M","useDataCache":false,"cacheExpirationTime":0,"showCacheTime":true,"showExtendedErrorMessages":true,"dateFormat":"default","showRefresh":true,"showExportOptions":true,"showFilterAsSeparateSeries":false,"userInfo":"@context.session.user","sharedContext":null,"colors":{},"filterConfigurations":"@state.parFilters","description":"Estimated Cost by Travel Type","componentId":"6a0bb81278ef88","filterPerMetric":[],"sortBy":"value","configVersion":"30.1.2","rangesConfig":{},"colorConfig":{"type":"default"},"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"Travel Request","sourceType":"table","tableOrViewName":"x_2348740_travel_0_travel_request","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV4XzIzNDg3NDBfdHJhdmVsXzBfdHJhdmVsX3JlcXVlc3QxNzk4ODAxOTUwMTM5","dataCategories":["trend","group","simple"]}],"groupBy":[{"groupBy":[{"dataSource":"dGFibGV4XzIzNDg3NDBfdHJhdmVsXzBfdHJhdmVsX3JlcXVlc3QxNzk4ODAxOTUwMTM5","groupByField":"travel_type","isRange":false,"isChoice":true,"isPaBucket":false}],"maxNumberOfGroups":10,"numberOfGroupsBasedOn":"NO_OF_GROUP_BASED_ON_PER_METRIC","showOthers":false,"disableRanges":false}],"metrics":[{"dataSource":"dGFibGV4XzIzNDg3NDBfdHJhdmVsXzBfdHJhdmVsX3JlcXVlc3QxNzk4ODAxOTUwMTM5","id":"1e109a99-6edd-4a34-a7de-050d10348eb6","aggregateFunction":"SUM","axisId":"primary","aggregateField":"estimated_cost","numberFormat":{"customFormat":false}}]}</properties><requested_by/><required_translations>[{"comment":"","code":"PAR_COMPONENT.42c44ac9c3a5df90ddcbd41d050131f4","message":"Travel Request"},{"comment":"","code":"PAR_COMPONENT.42c44ac9c3a5df90ddcbd41d050131f4","message":"Estimated Cost by Travel Type"},{"comment":"","code":"PAR_COMPONENT.42c44ac9c3a5df90ddcbd41d050131f4","message":"No data available."},{"comment":"","code":"PAR_COMPONENT.42c44ac9c3a5df90ddcbd41d050131f4","message":"There are no scores available for the selected criteria. Contact your admin for more info."}]</required_translations><scheduled_count>0</scheduled_count><sys_class_name>par_visualization</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2027-01-01 11:11:41</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>global</sys_domain_path><sys_id>42c44ac9c3a5df90ddcbd41d050131f4</sys_id><sys_mod_count>2</sys_mod_count><sys_name>Estimated Cost by Travel Type</sys_name><sys_package display_value="Travel Management" source="x_2348740_travel_0">897da1b6c35d9f50ddcbd41d05013151</sys_package><sys_policy/><sys_scope display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</sys_scope><sys_update_name>par_visualization_42c44ac9c3a5df90ddcbd41d050131f4</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2027-01-01 11:22:18</sys_updated_on><type>bar</type></par_visualization></record_update>]]></payload>
+<payload_hash>-709974052</payload_hash>
+<remote_update_set display_value="TM_S3_US302_Reports_v1">478c4689c3e5df90ddcbd41d05013156</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2027-01-01 11:45:37</sys_created_on>
+<sys_id>0b8c4689c3e5df90ddcbd41d05013157</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2d0fc7f4f0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2027-01-01 11:45:37</sys_updated_on>
+<table/>
+<target_name>Estimated Cost by Travel Type</target_name>
+<type>PAR Visualization</type>
+<update_domain>global</update_domain>
+<update_guid>e537020102e5df908132ee9bc50f8777</update_guid>
+<update_guid_history>e537020102e5df908132ee9bc50f8777:-709974052,2d3702011be5df9074c279ce5a825d74:-709974052,86c48ac9f4a5df9019bca1a1ae032ee4:-1231238191</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</application>
+<category>customer</category>
+<comments/>
+<name>par_visualization_permission_7e47c201c3e5df90ddcbd41d050131ab</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="par_visualization_permission"><par_visualization_permission action="INSERT_OR_UPDATE"><can_share>true</can_share><component display_value="Travel Approval SLA Status">fa474201c3e5df90ddcbd41d0501312b</component><group/><owner>true</owner><role/><sys_class_name>par_visualization_permission</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2027-01-01 11:22:39</sys_created_on><sys_id>7e47c201c3e5df90ddcbd41d050131ab</sys_id><sys_mod_count>0</sys_mod_count><sys_name>fa474201c3e5df90ddcbd41d0501312b</sys_name><sys_package display_value="Travel Management" source="x_2348740_travel_0">897da1b6c35d9f50ddcbd41d05013151</sys_package><sys_policy/><sys_scope display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</sys_scope><sys_update_name>par_visualization_permission_7e47c201c3e5df90ddcbd41d050131ab</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2027-01-01 11:22:39</sys_updated_on><user display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</user><write>true</write></par_visualization_permission></record_update>]]></payload>
+<payload_hash>76775150</payload_hash>
+<remote_update_set display_value="TM_S3_US302_Reports_v1">478c4689c3e5df90ddcbd41d05013156</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2027-01-01 11:45:37</sys_created_on>
+<sys_id>0b8c8689c3e5df90ddcbd41d05013107</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2d0fcd37e0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2027-01-01 11:45:37</sys_updated_on>
+<table/>
+<target_name>fa474201c3e5df90ddcbd41d0501312b</target_name>
+<type>PAR Visualization Permission</type>
+<update_domain>global</update_domain>
+<update_guid>fa47c20101e5df906466327c717475ae</update_guid>
+<update_guid_history>fa47c20101e5df906466327c717475ae:76775150</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</application>
+<category>customer</category>
+<comments/>
+<name>par_visualization_permission_69394205c3e5df90ddcbd41d0501319f</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="par_visualization_permission"><par_visualization_permission action="INSERT_OR_UPDATE"><can_share>false</can_share><component display_value="Estimated Cost by Travel Type">42c44ac9c3a5df90ddcbd41d050131f4</component><group/><owner>false</owner><role display_value="x_2348740_travel_0.travel_admin" name="x_2348740_travel_0.travel_admin">e55339b2c39d9f50ddcbd41d050131ec</role><sys_class_name>par_visualization_permission</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2027-01-01 11:31:02</sys_created_on><sys_id>69394205c3e5df90ddcbd41d0501319f</sys_id><sys_mod_count>0</sys_mod_count><sys_name>42c44ac9c3a5df90ddcbd41d050131f4</sys_name><sys_package display_value="Travel Management" source="x_2348740_travel_0">897da1b6c35d9f50ddcbd41d05013151</sys_package><sys_policy/><sys_scope display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</sys_scope><sys_update_name>par_visualization_permission_69394205c3e5df90ddcbd41d0501319f</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2027-01-01 11:31:02</sys_updated_on><user/><write>false</write></par_visualization_permission></record_update>]]></payload>
+<payload_hash>2092700618</payload_hash>
+<remote_update_set display_value="TM_S3_US302_Reports_v1">478c4689c3e5df90ddcbd41d05013156</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2027-01-01 11:45:37</sys_created_on>
+<sys_id>0f8c4689c3e5df90ddcbd41d05013158</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2d104809c0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2027-01-01 11:45:37</sys_updated_on>
+<table/>
+<target_name>42c44ac9c3a5df90ddcbd41d050131f4</target_name>
+<type>PAR Visualization Permission</type>
+<update_domain>global</update_domain>
+<update_guid>e939420569e5df90631ba94569cb81a2</update_guid>
+<update_guid_history>e939420569e5df90631ba94569cb81a2:2092700618</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</application>
+<category>customer</category>
+<comments/>
+<name>par_visualization_permission_f249c2c1c3e5df90ddcbd41d05013177</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="par_visualization_permission"><par_visualization_permission action="INSERT_OR_UPDATE"><can_share>false</can_share><component display_value="Travel Approval SLA Status">fa474201c3e5df90ddcbd41d0501312b</component><group/><owner>false</owner><role display_value="x_2348740_travel_0.travel_admin" name="x_2348740_travel_0.travel_admin">e55339b2c39d9f50ddcbd41d050131ec</role><sys_class_name>par_visualization_permission</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2027-01-01 11:31:23</sys_created_on><sys_id>f249c2c1c3e5df90ddcbd41d05013177</sys_id><sys_mod_count>0</sys_mod_count><sys_name>fa474201c3e5df90ddcbd41d0501312b</sys_name><sys_package display_value="Travel Management" source="x_2348740_travel_0">897da1b6c35d9f50ddcbd41d05013151</sys_package><sys_policy/><sys_scope display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</sys_scope><sys_update_name>par_visualization_permission_f249c2c1c3e5df90ddcbd41d05013177</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2027-01-01 11:31:23</sys_updated_on><user/><write>false</write></par_visualization_permission></record_update>]]></payload>
+<payload_hash>709112803</payload_hash>
+<remote_update_set display_value="TM_S3_US302_Reports_v1">478c4689c3e5df90ddcbd41d05013156</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2027-01-01 11:45:37</sys_created_on>
+<sys_id>0f8c8689c3e5df90ddcbd41d05013108</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2d104d2a40000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2027-01-01 11:45:37</sys_updated_on>
+<table/>
+<target_name>fa474201c3e5df90ddcbd41d0501312b</target_name>
+<type>PAR Visualization Permission</type>
+<update_domain>global</update_domain>
+<update_guid>76494605b0e5df905f46dfbabcc80c5b</update_guid>
+<update_guid_history>76494605b0e5df905f46dfbabcc80c5b:709112803</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</application>
+<category>customer</category>
+<comments/>
+<name>par_visualization_permission_7614c289c3a5df90ddcbd41d050131f0</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="par_visualization_permission"><par_visualization_permission action="INSERT_OR_UPDATE"><can_share>true</can_share><component display_value="Travel Requests by State">be148249c3a5df90ddcbd41d0501314d</component><group/><owner>true</owner><role/><sys_class_name>par_visualization_permission</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2027-01-01 11:08:44</sys_created_on><sys_id>7614c289c3a5df90ddcbd41d050131f0</sys_id><sys_mod_count>0</sys_mod_count><sys_name>be148249c3a5df90ddcbd41d0501314d</sys_name><sys_package display_value="Travel Management" source="x_2348740_travel_0">897da1b6c35d9f50ddcbd41d05013151</sys_package><sys_policy/><sys_scope display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</sys_scope><sys_update_name>par_visualization_permission_7614c289c3a5df90ddcbd41d050131f0</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2027-01-01 11:08:44</sys_updated_on><user display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</user><write>true</write></par_visualization_permission></record_update>]]></payload>
+<payload_hash>-484203893</payload_hash>
+<remote_update_set display_value="TM_S3_US302_Reports_v1">478c4689c3e5df90ddcbd41d05013156</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2027-01-01 11:45:37</sys_created_on>
+<sys_id>438c4689c3e5df90ddcbd41d05013159</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2d0f015cf0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2027-01-01 11:45:37</sys_updated_on>
+<table/>
+<target_name>be148249c3a5df90ddcbd41d0501314d</target_name>
+<type>PAR Visualization Permission</type>
+<update_domain>global</update_domain>
+<update_guid>7614068982a5df90b1a76c2dc9c78c01</update_guid>
+<update_guid_history>7614068982a5df90b1a76c2dc9c78c01:-484203893</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</application>
+<category>customer</category>
+<comments/>
+<name>par_visualization_permission_f9198ec1c3e5df90ddcbd41d050131d1</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="par_visualization_permission"><par_visualization_permission action="INSERT_OR_UPDATE"><can_share>false</can_share><component display_value="Travel Requests by State">be148249c3a5df90ddcbd41d0501314d</component><group/><owner>false</owner><role display_value="x_2348740_travel_0.travel_approver" name="x_2348740_travel_0.travel_approver">2433f1b2c39d9f50ddcbd41d05013133</role><sys_class_name>par_visualization_permission</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2027-01-01 11:30:31</sys_created_on><sys_id>f9198ec1c3e5df90ddcbd41d050131d1</sys_id><sys_mod_count>0</sys_mod_count><sys_name>be148249c3a5df90ddcbd41d0501314d</sys_name><sys_package display_value="Travel Management" source="x_2348740_travel_0">897da1b6c35d9f50ddcbd41d05013151</sys_package><sys_policy/><sys_scope display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</sys_scope><sys_update_name>par_visualization_permission_f9198ec1c3e5df90ddcbd41d050131d1</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2027-01-01 11:30:31</sys_updated_on><user/><write>false</write></par_visualization_permission></record_update>]]></payload>
+<payload_hash>1723541163</payload_hash>
+<remote_update_set display_value="TM_S3_US302_Reports_v1">478c4689c3e5df90ddcbd41d05013156</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2027-01-01 11:45:37</sys_created_on>
+<sys_id>438c8689c3e5df90ddcbd41d05013109</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2d10406660000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2027-01-01 11:45:37</sys_updated_on>
+<table/>
+<target_name>be148249c3a5df90ddcbd41d0501314d</target_name>
+<type>PAR Visualization Permission</type>
+<update_domain>global</update_domain>
+<update_guid>f5198ec1b7e5df9014315d94110065d4</update_guid>
+<update_guid_history>f5198ec1b7e5df9014315d94110065d4:1723541163</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</application>
+<category>customer</category>
+<comments/>
+<name>par_visualization_be148249c3a5df90ddcbd41d0501314d</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_visualization"><par_visualization action="INSERT_OR_UPDATE"><active>true</active><certified>false</certified><description>Travel Requests by State</description><macroponent display_value="Donut">a2b0596cec6b9d49dd1ff9bf76b5084b</macroponent><name>Travel Requests by State</name><properties>{"selectedElements":[],"showDataLabels":true,"dataLabelsType":"both","truncationType":"end","showRegister":true,"registerPosition":"bottom","registerOrientation":"horizontal","showRegisterOnSameLine":false,"showRegisterValue":false,"legendHorizontalAlignment":"center","legendExpandToFit":false,"showRegisterPercentage":false,"showPercentageOfTotalInTooltip":true,"newReporting":false,"enableAddZerosAtApi":true,"additionalGroupByConfig":[],"showHeader":true,"supportsTableView":true,"showTotalAggregate":false,"showSubAggregate":false,"showFirstGroupAggregate":false,"showSecondGroupAggregate":false,"hideMatrixAggregate":false,"lineClamp":1,"headerTitleAlignment":"start","wrapTitle":false,"showLoadingIndicator":false,"showHeaderSeparator":false,"contextMenuActions":[],"headingLevel":2,"showBorder":true,"bareBorder":false,"telemetry":null,"showDataPassthrough":false,"refreshRequest":"","showAdditionalGroupBySelector":false,"allowAdditionalGroupByPerMetric":false,"dataPassthrough":null,"sortByOrder":"desc","showChange":false,"showChangePercentage":false,"showTarget":false,"showForecast":false,"showForecastRange":false,"showTrend":false,"showConfidenceBand":false,"showGapPercentage":false,"showSparkline":false,"showMetricLabel":false,"showThreshold":false,"showComment":false,"followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableClickAndStay":false,"showDataTable":false,"enableCustomEmptyState":false,"emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","hideDevSettings":false,"configPropModifiers":{},"showMaximumRange":false,"allowChangeDateRange":false,"showDateRangeByDefault":false,"applyDateRange":false,"numberOfPeriods":3,"showAbsolutePeriod":false,"autoAggregatePeriods":false,"scoreType":null,"showChangeFrom":"previous","useCurrentDateForEnd":false,"periodOverPeriod":false,"period":"M","useDataCache":false,"cacheExpirationTime":0,"showCacheTime":true,"showExtendedErrorMessages":true,"dateFormat":"default","showRefresh":true,"showExportOptions":true,"showFilterAsSeparateSeries":false,"userInfo":"@context.session.user","sharedContext":null,"colors":{},"filterConfigurations":[],"description":"Travel Requests by State","componentId":"c6e86cb990deb","filterPerMetric":[],"sortBy":"value","configVersion":"30.1.2","showTotalValue":false,"rangesConfig":{},"colorConfig":{"type":"default"},"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"Travel Request","sourceType":"table","tableOrViewName":"x_2348740_travel_0_travel_request","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV4XzIzNDg3NDBfdHJhdmVsXzBfdHJhdmVsX3JlcXVlc3QxNzk4ODAxODMzNjQ0","dataCategories":["trend","group","simple"]}],"groupBy":[{"groupBy":[{"dataSource":"dGFibGV4XzIzNDg3NDBfdHJhdmVsXzBfdHJhdmVsX3JlcXVlc3QxNzk4ODAxODMzNjQ0","groupByField":"state","isRange":false,"isChoice":true,"isPaBucket":false}],"maxNumberOfGroups":10,"numberOfGroupsBasedOn":"NO_OF_GROUP_BASED_ON_PER_METRIC","showOthers":false,"disableRanges":false}],"metrics":[{"dataSource":"dGFibGV4XzIzNDg3NDBfdHJhdmVsXzBfdHJhdmVsX3JlcXVlc3QxNzk4ODAxODMzNjQ0","id":"ca37be03-f6e2-457d-993d-cabd1e67e23d","aggregateFunction":"COUNT","numberFormat":{"customFormat":false},"axisId":"primary"}]}</properties><requested_by/><required_translations>[{"comment":"","code":"PAR_COMPONENT.be148249c3a5df90ddcbd41d0501314d","message":"Travel Request"},{"comment":"","code":"PAR_COMPONENT.be148249c3a5df90ddcbd41d0501314d","message":"Travel Requests by State"},{"comment":"","code":"PAR_COMPONENT.be148249c3a5df90ddcbd41d0501314d","message":"No data available."},{"comment":"","code":"PAR_COMPONENT.be148249c3a5df90ddcbd41d0501314d","message":"There are no scores available for the selected criteria. Contact your admin for more info."}]</required_translations><scheduled_count>0</scheduled_count><sys_class_name>par_visualization</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2027-01-01 11:08:44</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>global</sys_domain_path><sys_id>be148249c3a5df90ddcbd41d0501314d</sys_id><sys_mod_count>3</sys_mod_count><sys_name>Travel Requests by State</sys_name><sys_package display_value="Travel Management" source="x_2348740_travel_0">897da1b6c35d9f50ddcbd41d05013151</sys_package><sys_policy/><sys_scope display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</sys_scope><sys_update_name>par_visualization_be148249c3a5df90ddcbd41d0501314d</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2027-01-01 11:11:17</sys_updated_on><type>donut</type></par_visualization></record_update>]]></payload>
+<payload_hash>244821791</payload_hash>
+<remote_update_set display_value="TM_S3_US302_Reports_v1">478c4689c3e5df90ddcbd41d05013156</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2027-01-01 11:45:37</sys_created_on>
+<sys_id>4f8c4689c3e5df90ddcbd41d05013157</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2d0f26be50000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2027-01-01 11:45:37</sys_updated_on>
+<table/>
+<target_name>Travel Requests by State</target_name>
+<type>PAR Visualization</type>
+<update_domain>global</update_domain>
+<update_guid>10b4c6c9f7a5df9038d72fefddf1b95d</update_guid>
+<update_guid_history>10b4c6c9f7a5df9038d72fefddf1b95d:244821791,cf448a897aa5df90a0292af62952484e:-1304228358,7214c289ada5df90495207a79f132cee:1967133523</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</application>
+<category>customer</category>
+<comments/>
+<name>par_visualization_permission_a9394205c3e5df90ddcbd41d050131a4</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="par_visualization_permission"><par_visualization_permission action="INSERT_OR_UPDATE"><can_share>false</can_share><component display_value="Estimated Cost by Travel Type">42c44ac9c3a5df90ddcbd41d050131f4</component><group/><owner>false</owner><role display_value="x_2348740_travel_0.travel_approver" name="x_2348740_travel_0.travel_approver">2433f1b2c39d9f50ddcbd41d05013133</role><sys_class_name>par_visualization_permission</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2027-01-01 11:31:02</sys_created_on><sys_id>a9394205c3e5df90ddcbd41d050131a4</sys_id><sys_mod_count>0</sys_mod_count><sys_name>42c44ac9c3a5df90ddcbd41d050131f4</sys_name><sys_package display_value="Travel Management" source="x_2348740_travel_0">897da1b6c35d9f50ddcbd41d05013151</sys_package><sys_policy/><sys_scope display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</sys_scope><sys_update_name>par_visualization_permission_a9394205c3e5df90ddcbd41d050131a4</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2027-01-01 11:31:02</sys_updated_on><user/><write>false</write></par_visualization_permission></record_update>]]></payload>
+<payload_hash>-764256523</payload_hash>
+<remote_update_set display_value="TM_S3_US302_Reports_v1">478c4689c3e5df90ddcbd41d05013156</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2027-01-01 11:45:37</sys_created_on>
+<sys_id>4f8c8689c3e5df90ddcbd41d05013107</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2d10480c40000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2027-01-01 11:45:37</sys_updated_on>
+<table/>
+<target_name>42c44ac9c3a5df90ddcbd41d050131f4</target_name>
+<type>PAR Visualization Permission</type>
+<update_domain>global</update_domain>
+<update_guid>a53942051fe5df90fbed478491f3c1a7</update_guid>
+<update_guid_history>a53942051fe5df90fbed478491f3c1a7:-764256523</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</application>
+<category>customer</category>
+<comments/>
+<name>par_visualization_fa474201c3e5df90ddcbd41d0501312b</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_visualization"><par_visualization action="INSERT_OR_UPDATE"><active>true</active><certified>false</certified><description>Travel Approval SLA Status</description><macroponent display_value="Donut">a2b0596cec6b9d49dd1ff9bf76b5084b</macroponent><name>Travel Approval SLA Status</name><properties>{"selectedElements":[],"showDataLabels":true,"dataLabelsType":"both","truncationType":"end","showRegister":true,"registerPosition":"bottom","registerOrientation":"horizontal","showRegisterOnSameLine":false,"showRegisterValue":false,"legendHorizontalAlignment":"center","legendExpandToFit":false,"showRegisterPercentage":false,"showPercentageOfTotalInTooltip":true,"newReporting":false,"enableAddZerosAtApi":true,"additionalGroupByConfig":[],"showHeader":true,"supportsTableView":true,"showTotalAggregate":false,"showSubAggregate":false,"showFirstGroupAggregate":false,"showSecondGroupAggregate":false,"hideMatrixAggregate":false,"lineClamp":1,"headerTitleAlignment":"start","wrapTitle":false,"showLoadingIndicator":false,"showHeaderSeparator":false,"contextMenuActions":[],"headingLevel":2,"showBorder":true,"bareBorder":false,"telemetry":null,"showDataPassthrough":false,"refreshRequest":"","showAdditionalGroupBySelector":false,"allowAdditionalGroupByPerMetric":false,"dataPassthrough":null,"sortByOrder":"desc","showChange":false,"showChangePercentage":false,"showTarget":false,"showForecast":false,"showForecastRange":false,"showTrend":false,"showConfidenceBand":false,"showGapPercentage":false,"showSparkline":false,"showMetricLabel":false,"showThreshold":false,"showComment":false,"followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableClickAndStay":false,"showDataTable":false,"enableCustomEmptyState":false,"emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","hideDevSettings":false,"configPropModifiers":{},"showMaximumRange":false,"allowChangeDateRange":false,"showDateRangeByDefault":false,"applyDateRange":false,"numberOfPeriods":3,"showAbsolutePeriod":false,"autoAggregatePeriods":false,"scoreType":null,"showChangeFrom":"previous","useCurrentDateForEnd":false,"periodOverPeriod":false,"period":"M","useDataCache":false,"cacheExpirationTime":0,"showCacheTime":true,"showExtendedErrorMessages":true,"dateFormat":"default","showRefresh":true,"showExportOptions":true,"showFilterAsSeparateSeries":false,"userInfo":"@context.session.user","sharedContext":null,"colors":{},"filterConfigurations":[],"description":"Travel Approval SLA Status","componentId":"b91443bb88a1a","filterPerMetric":[],"sortBy":"value","configVersion":"30.1.2","showTotalValue":false,"rangesConfig":{},"colorConfig":{"type":"default"},"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"Task SLA","sourceType":"table","tableOrViewName":"task_sla","filterQuery":"sla=5bc735bfc3519790ddcbd41d0501310d","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV0YXNrX3NsYTE3OTg4MDI2ODM5ODE=","dataCategories":["trend","group","simple"]}],"groupBy":[{"groupBy":[{"dataSource":"dGFibGV0YXNrX3NsYTE3OTg4MDI2ODM5ODE=","groupByField":"stage","isRange":false,"isChoice":true,"isPaBucket":false}],"maxNumberOfGroups":10,"numberOfGroupsBasedOn":"NO_OF_GROUP_BASED_ON_PER_METRIC","showOthers":false,"disableRanges":false}],"metrics":[{"dataSource":"dGFibGV0YXNrX3NsYTE3OTg4MDI2ODM5ODE=","id":"89e4f074-3472-44bf-a45b-f8c0dc9e0344","aggregateFunction":"COUNT","numberFormat":{"customFormat":false},"axisId":"primary"}]}</properties><requested_by/><required_translations>[{"comment":"","code":"PAR_COMPONENT.fa474201c3e5df90ddcbd41d0501312b","message":"Task SLA"},{"comment":"","code":"PAR_COMPONENT.fa474201c3e5df90ddcbd41d0501312b","message":"Travel Approval SLA Status"},{"comment":"","code":"PAR_COMPONENT.fa474201c3e5df90ddcbd41d0501312b","message":"No data available."},{"comment":"","code":"PAR_COMPONENT.fa474201c3e5df90ddcbd41d0501312b","message":"There are no scores available for the selected criteria. Contact your admin for more info."}]</required_translations><scheduled_count>0</scheduled_count><sys_class_name>par_visualization</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2027-01-01 11:22:39</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>global</sys_domain_path><sys_id>fa474201c3e5df90ddcbd41d0501312b</sys_id><sys_mod_count>3</sys_mod_count><sys_name>Travel Approval SLA Status</sys_name><sys_package display_value="Travel Management" source="x_2348740_travel_0">897da1b6c35d9f50ddcbd41d05013151</sys_package><sys_policy/><sys_scope display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</sys_scope><sys_update_name>par_visualization_fa474201c3e5df90ddcbd41d0501312b</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2027-01-01 11:27:26</sys_updated_on><type>donut</type></par_visualization></record_update>]]></payload>
+<payload_hash>-679446873</payload_hash>
+<remote_update_set display_value="TM_S3_US302_Reports_v1">478c4689c3e5df90ddcbd41d05013156</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2027-01-01 11:45:37</sys_created_on>
+<sys_id>838c4689c3e5df90ddcbd41d05013158</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2d10135ae0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2027-01-01 11:45:37</sys_updated_on>
+<table/>
+<target_name>Travel Approval SLA Status</target_name>
+<type>PAR Visualization</type>
+<update_domain>global</update_domain>
+<update_guid>fc68c28103e5df90b5441834352ccb1a</update_guid>
+<update_guid_history>fc68c28103e5df90b5441834352ccb1a:-679446873,9597ca0117e5df902ce19b6169c582d7:-667812688,3247c20135e5df9007c6aaac45ce0aaa:-1102956740</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</application>
+<category>customer</category>
+<comments/>
+<name>par_visualization_permission_b9198ec1c3e5df90ddcbd41d050131cc</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="par_visualization_permission"><par_visualization_permission action="INSERT_OR_UPDATE"><can_share>false</can_share><component display_value="Travel Requests by State">be148249c3a5df90ddcbd41d0501314d</component><group/><owner>false</owner><role display_value="x_2348740_travel_0.travel_admin" name="x_2348740_travel_0.travel_admin">e55339b2c39d9f50ddcbd41d050131ec</role><sys_class_name>par_visualization_permission</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2027-01-01 11:30:31</sys_created_on><sys_id>b9198ec1c3e5df90ddcbd41d050131cc</sys_id><sys_mod_count>0</sys_mod_count><sys_name>be148249c3a5df90ddcbd41d0501314d</sys_name><sys_package display_value="Travel Management" source="x_2348740_travel_0">897da1b6c35d9f50ddcbd41d05013151</sys_package><sys_policy/><sys_scope display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</sys_scope><sys_update_name>par_visualization_permission_b9198ec1c3e5df90ddcbd41d050131cc</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2027-01-01 11:30:31</sys_updated_on><user/><write>false</write></par_visualization_permission></record_update>]]></payload>
+<payload_hash>-1095651392</payload_hash>
+<remote_update_set display_value="TM_S3_US302_Reports_v1">478c4689c3e5df90ddcbd41d05013156</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2027-01-01 11:45:37</sys_created_on>
+<sys_id>838c8689c3e5df90ddcbd41d05013108</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2d104062f0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2027-01-01 11:45:37</sys_updated_on>
+<table/>
+<target_name>be148249c3a5df90ddcbd41d0501314d</target_name>
+<type>PAR Visualization Permission</type>
+<update_domain>global</update_domain>
+<update_guid>3d198ec11ce5df90c2e5b84e1b5212cf</update_guid>
+<update_guid_history>3d198ec11ce5df90c2e5b84e1b5212cf:-1095651392</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>iamsync_type_f299a0c4ebb35110bd1e0c73a2522840</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="iamsync_type"><iamsync_type action="INSERT_OR_UPDATE"><complete_percentage>0</complete_percentage><id_fields>user_name,email</id_fields><status>Ready</status><sys_class_name>iamsync_type</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2022-12-11 04:52:45</sys_created_on><sys_id>f299a0c4ebb35110bd1e0c73a2522840</sys_id><sys_mod_count>8</sys_mod_count><sys_name>User</sys_name><sys_package display_value="Federated ID Generation" source="com.glide.identity.globalid">c647030f60601310850b62161f06bbfc</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>iamsync_type_f299a0c4ebb35110bd1e0c73a2522840</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2027-01-01 08:02:04</sys_updated_on><table_name>sys_user</table_name><type_name>User</type_name></iamsync_type></record_update>]]></payload>
+<payload_hash>1570126735</payload_hash>
+<remote_update_set display_value="TM_S3_US302_Reports_v1">478c4689c3e5df90ddcbd41d05013156</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2027-01-01 11:45:37</sys_created_on>
+<sys_id>8b8c4689c3e5df90ddcbd41d05013156</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2d04531300000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2027-01-01 11:45:37</sys_updated_on>
+<table/>
+<target_name>User</target_name>
+<type>Federated ID Criteria</type>
+<update_domain>global</update_domain>
+<update_guid>e069114175ed9f90b9f9a3f13403c2ed</update_guid>
+<update_guid_history>e069114175ed9f90b9f9a3f13403c2ed:1570126735,dc70d922e0411310f6a141ee4f0e2c87:859082856,d470d922704113105d25447304eac683:608802484,0070992296411310071767264a18c3b1:161541107,70305daaed011310c52cc956c8d3f415:1570126735,ab25d78340245310e13622f625345421:608802484,db25d783d7245310bbd8253628b85917:-1384939867,17259783f92453102516fd2d7206568c:-1652064069</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</application>
+<category>customer</category>
+<comments/>
+<name>par_visualization_permission_36494605c3e5df90ddcbd41d0501315d</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="par_visualization_permission"><par_visualization_permission action="INSERT_OR_UPDATE"><can_share>false</can_share><component display_value="Travel Approval SLA Status">fa474201c3e5df90ddcbd41d0501312b</component><group/><owner>false</owner><role display_value="x_2348740_travel_0.travel_approver" name="x_2348740_travel_0.travel_approver">2433f1b2c39d9f50ddcbd41d05013133</role><sys_class_name>par_visualization_permission</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2027-01-01 11:31:23</sys_created_on><sys_id>36494605c3e5df90ddcbd41d0501315d</sys_id><sys_mod_count>0</sys_mod_count><sys_name>fa474201c3e5df90ddcbd41d0501312b</sys_name><sys_package display_value="Travel Management" source="x_2348740_travel_0">897da1b6c35d9f50ddcbd41d05013151</sys_package><sys_policy/><sys_scope display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</sys_scope><sys_update_name>par_visualization_permission_36494605c3e5df90ddcbd41d0501315d</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2027-01-01 11:31:23</sys_updated_on><user/><write>false</write></par_visualization_permission></record_update>]]></payload>
+<payload_hash>733529486</payload_hash>
+<remote_update_set display_value="TM_S3_US302_Reports_v1">478c4689c3e5df90ddcbd41d05013156</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2027-01-01 11:45:37</sys_created_on>
+<sys_id>c78c4689c3e5df90ddcbd41d05013158</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2d104d2d00000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2027-01-01 11:45:37</sys_updated_on>
+<table/>
+<target_name>fa474201c3e5df90ddcbd41d0501312b</target_name>
+<type>PAR Visualization Permission</type>
+<update_domain>global</update_domain>
+<update_guid>3249460514e5df90f9dd2e41833ed560</update_guid>
+<update_guid_history>3249460514e5df90f9dd2e41833ed560:733529486</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</application>
+<category>customer</category>
+<comments/>
+<name>par_visualization_permission_c2c48ac9c3a5df90ddcbd41d050131e6</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="par_visualization_permission"><par_visualization_permission action="INSERT_OR_UPDATE"><can_share>true</can_share><component display_value="Estimated Cost by Travel Type">42c44ac9c3a5df90ddcbd41d050131f4</component><group/><owner>true</owner><role/><sys_class_name>par_visualization_permission</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2027-01-01 11:11:41</sys_created_on><sys_id>c2c48ac9c3a5df90ddcbd41d050131e6</sys_id><sys_mod_count>0</sys_mod_count><sys_name>42c44ac9c3a5df90ddcbd41d050131f4</sys_name><sys_package display_value="Travel Management" source="x_2348740_travel_0">897da1b6c35d9f50ddcbd41d05013151</sys_package><sys_policy/><sys_scope display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</sys_scope><sys_update_name>par_visualization_permission_c2c48ac9c3a5df90ddcbd41d050131e6</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2027-01-01 11:11:41</sys_updated_on><user display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</user><write>true</write></par_visualization_permission></record_update>]]></payload>
+<payload_hash>607507683</payload_hash>
+<remote_update_set display_value="TM_S3_US302_Reports_v1">478c4689c3e5df90ddcbd41d05013156</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2027-01-01 11:45:37</sys_created_on>
+<sys_id>c78c8689c3e5df90ddcbd41d05013108</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2d0f2c91a0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2027-01-01 11:45:37</sys_updated_on>
+<table/>
+<target_name>42c44ac9c3a5df90ddcbd41d050131f4</target_name>
+<type>PAR Visualization Permission</type>
+<update_domain>global</update_domain>
+<update_guid>42c48ac9bfa5df90b63501a3983da0e9</update_guid>
+<update_guid_history>42c48ac9bfa5df90b63501a3983da0e9:607507683</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</application>
+<category>customer</category>
+<comments/>
+<name>catalog_ui_policy_action_0d97eed8c3219b90ddcbd41d05013162</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="catalog_ui_policy_action"><catalog_ui_policy_action action="INSERT_OR_UPDATE"><catalog_item display_value="Submit a Travel Request">4fe2e6fbc3959790ddcbd41d0501312a</catalog_item><catalog_variable>IO:3825aebfc3959790ddcbd41d050131bb</catalog_variable><cleared>false</cleared><disabled>ignore</disabled><field/><field_message/><field_message_type>none</field_message_type><mandatory>true</mandatory><order>100</order><sys_class_name>catalog_ui_policy_action</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-30 05:48:26</sys_created_on><sys_id>0d97eed8c3219b90ddcbd41d05013162</sys_id><sys_mod_count>0</sys_mod_count><sys_name>business_justification</sys_name><sys_package display_value="Travel Management" source="x_2348740_travel_0">897da1b6c35d9f50ddcbd41d05013151</sys_package><sys_policy/><sys_scope display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</sys_scope><sys_update_name>catalog_ui_policy_action_0d97eed8c3219b90ddcbd41d05013162</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-30 05:48:26</sys_updated_on><table/><ui_policy display_value="Require Business Justification for Cost &gt; 500">26952a33c3d59790ddcbd41d050131e1</ui_policy><value/><value_action>ignore</value_action><variable>business_justification</variable><variable_set/><visible>ignore</visible></catalog_ui_policy_action><sys_translated_text action="delete_multiple" query="documentkey=0d97eed8c3219b90ddcbd41d05013162"/></record_update>]]></payload>
+<payload_hash>-17923415</payload_hash>
+<remote_update_set display_value="TM_S3_US301_RecordProducer_v1">8b8c8689c3e5df90ddcbd41d05013109</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2027-01-01 11:45:37</sys_created_on>
+<sys_id>078c8689c3e5df90ddcbd41d0501310a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2c57e1fc00000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2027-01-01 11:45:37</sys_updated_on>
+<table/>
+<target_name>business_justification</target_name>
+<type>Catalog UI Policy Action</type>
+<update_domain>global</update_domain>
+<update_guid>ef97221c4b219b909d5aea980969cb55</update_guid>
+<update_guid_history>ef97221c4b219b909d5aea980969cb55:-17923415</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</application>
+<category>customer</category>
+<comments/>
+<name>item_option_new_9424e67fc3959790ddcbd41d050131af</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="item_option_new"&gt;&lt;item_option_new action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;attributes/&gt;&lt;cat_item display_value="Submit a Travel Request"&gt;4fe2e6fbc3959790ddcbd41d0501312a&lt;/cat_item&gt;&lt;category/&gt;&lt;choice_direction&gt;down&lt;/choice_direction&gt;&lt;choice_field/&gt;&lt;choice_table/&gt;&lt;conversational_label/&gt;&lt;create_roles/&gt;&lt;default_html_value/&gt;&lt;default_value/&gt;&lt;delete_roles/&gt;&lt;delivery_plan/&gt;&lt;description/&gt;&lt;disable_initial_slot_fill&gt;false&lt;/disable_initial_slot_fill&gt;&lt;display_title&gt;false&lt;/display_title&gt;&lt;do_not_select_first&gt;false&lt;/do_not_select_first&gt;&lt;dynamic_default_value/&gt;&lt;dynamic_ref_qual/&gt;&lt;dynamic_value_dot_walk_path/&gt;&lt;dynamic_value_field/&gt;&lt;enable_also_request_for&gt;false&lt;/enable_also_request_for&gt;&lt;example_text/&gt;&lt;field&gt;departure_date&lt;/field&gt;&lt;global&gt;false&lt;/global&gt;&lt;help_tag&gt;More information&lt;/help_tag&gt;&lt;help_text/&gt;&lt;hidden&gt;false&lt;/hidden&gt;&lt;hide_on_grid&gt;false&lt;/hide_on_grid&gt;&lt;include_none&gt;false&lt;/include_none&gt;&lt;instructions/&gt;&lt;layout&gt;normal&lt;/layout&gt;&lt;list_table/&gt;&lt;lookup_dependent_question/&gt;&lt;lookup_label/&gt;&lt;lookup_price/&gt;&lt;lookup_source/&gt;&lt;lookup_table/&gt;&lt;lookup_unique&gt;false&lt;/lookup_unique&gt;&lt;lookup_value/&gt;&lt;lux_widget/&gt;&lt;macro/&gt;&lt;macroponent/&gt;&lt;mandatory&gt;true&lt;/mandatory&gt;&lt;map_to_field&gt;true&lt;/map_to_field&gt;&lt;mask_use_confirmation&gt;false&lt;/mask_use_confirmation&gt;&lt;mask_use_encryption&gt;false&lt;/mask_use_encryption&gt;&lt;name&gt;departure_date&lt;/name&gt;&lt;no_auto_populate_also_request_for&gt;false&lt;/no_auto_populate_also_request_for&gt;&lt;not_available_conversation&gt;false&lt;/not_available_conversation&gt;&lt;order&gt;200&lt;/order&gt;&lt;post_insert_script/&gt;&lt;price_if_checked&gt;0&lt;/price_if_checked&gt;&lt;pricing_implications&gt;false&lt;/pricing_implications&gt;&lt;published_ref/&gt;&lt;question_text&gt;Departure Date&lt;/question_text&gt;&lt;read_only&gt;false&lt;/read_only&gt;&lt;read_roles/&gt;&lt;read_script/&gt;&lt;rec_lookup_price/&gt;&lt;rec_price_if_checked&gt;0&lt;/rec_price_if_checked&gt;&lt;record/&gt;&lt;record_producer_table&gt;x_2348740_travel_0_travel_request&lt;/record_producer_table&gt;&lt;reference/&gt;&lt;reference_qual/&gt;&lt;reference_qual_condition/&gt;&lt;rich_text/&gt;&lt;roles_to_use_also_request_for/&gt;&lt;save_script&gt;&lt;![CDATA[/** This script is executed before the Record is generated
+* `current`- GlideRecord produced by Record Producer
+* Don't use `current.update()` or `current.insert()` as the record is generated by Record Producer
+* Don't use `current.setValue('sys_class_name', 'xxx')` as this will trigger reparent flow and can cause data loss
+* Avoid `current.setAbortAction()` and generate a separate record
+* Use `producer.var1` to access variables
+*/]]&gt;&lt;/save_script&gt;&lt;scale_max&gt;5&lt;/scale_max&gt;&lt;scale_min&gt;0&lt;/scale_min&gt;&lt;show_help&gt;false&lt;/show_help&gt;&lt;show_help_on_load&gt;false&lt;/show_help_on_load&gt;&lt;sp_widget/&gt;&lt;summary_macro/&gt;&lt;sys_class_name&gt;item_option_new&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-28 16:16:15&lt;/sys_created_on&gt;&lt;sys_id&gt;9424e67fc3959790ddcbd41d050131af&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_name&gt;Departure Date&lt;/sys_name&gt;&lt;sys_package display_value="Travel Management" source="x_2348740_travel_0"&gt;897da1b6c35d9f50ddcbd41d05013151&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Travel Management"&gt;897da1b6c35d9f50ddcbd41d05013151&lt;/sys_scope&gt;&lt;sys_update_name&gt;item_option_new_9424e67fc3959790ddcbd41d050131af&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-30 05:28:42&lt;/sys_updated_on&gt;&lt;table/&gt;&lt;tooltip/&gt;&lt;topic_block/&gt;&lt;type&gt;9&lt;/type&gt;&lt;ui_page/&gt;&lt;unique&gt;false&lt;/unique&gt;&lt;use_dynamic_default&gt;false&lt;/use_dynamic_default&gt;&lt;use_reference_qualifier&gt;simple&lt;/use_reference_qualifier&gt;&lt;validate_regex/&gt;&lt;variable_name/&gt;&lt;variable_set/&gt;&lt;variable_width/&gt;&lt;visibility&gt;1&lt;/visibility&gt;&lt;visible_bundle&gt;true&lt;/visible_bundle&gt;&lt;visible_guide&gt;true&lt;/visible_guide&gt;&lt;visible_standalone&gt;true&lt;/visible_standalone&gt;&lt;visible_summary&gt;true&lt;/visible_summary&gt;&lt;write_roles/&gt;&lt;/item_option_new&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=9424e67fc3959790ddcbd41d050131af"/&gt;&lt;fx_price action="delete_multiple" query="id=9424e67fc3959790ddcbd41d050131af"/&gt;&lt;fx_price action="INSERT_OR_UPDATE"&gt;&lt;amount&gt;0&lt;/amount&gt;&lt;currency display_value="USD"&gt;USD&lt;/currency&gt;&lt;field&gt;price_if_checked&lt;/field&gt;&lt;id&gt;9424e67fc3959790ddcbd41d050131af&lt;/id&gt;&lt;parent/&gt;&lt;reference_amount&gt;0&lt;/reference_amount&gt;&lt;reference_currency display_value="USD"&gt;USD&lt;/reference_currency&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-28 16:16:15&lt;/sys_created_on&gt;&lt;sys_id&gt;1c24e67fc3959790ddcbd41d050131b0&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-28 16:16:15&lt;/sys_updated_on&gt;&lt;table&gt;item_option_new&lt;/table&gt;&lt;type&gt;calculated&lt;/type&gt;&lt;/fx_price&gt;&lt;fx_price action="INSERT_OR_UPDATE"&gt;&lt;amount&gt;0&lt;/amount&gt;&lt;currency display_value="USD"&gt;USD&lt;/currency&gt;&lt;field&gt;rec_price_if_checked&lt;/field&gt;&lt;id&gt;9424e67fc3959790ddcbd41d050131af&lt;/id&gt;&lt;parent/&gt;&lt;reference_amount&gt;0&lt;/reference_amount&gt;&lt;reference_currency display_value="USD"&gt;USD&lt;/reference_currency&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-28 16:16:15&lt;/sys_created_on&gt;&lt;sys_id&gt;5c24e67fc3959790ddcbd41d050131af&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-28 16:16:15&lt;/sys_updated_on&gt;&lt;table&gt;item_option_new&lt;/table&gt;&lt;type&gt;calculated&lt;/type&gt;&lt;/fx_price&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-1969382310</payload_hash>
+<remote_update_set display_value="TM_S3_US301_RecordProducer_v1">8b8c8689c3e5df90ddcbd41d05013109</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2027-01-01 11:45:37</sys_created_on>
+<sys_id>0b8c8689c3e5df90ddcbd41d0501310b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2c56c0d940000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2027-01-01 11:45:37</sys_updated_on>
+<table/>
+<target_name>Departure Date</target_name>
+<type>Variable</type>
+<update_domain>global</update_domain>
+<update_guid>9e136ed099219b90b2fd8a9327f4cb0b</update_guid>
+<update_guid_history>9e136ed099219b90b2fd8a9327f4cb0b:-1969382310,9824ea7fb795979057109b1c795a75ed:-1830252862</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</application>
+<category>customer</category>
+<comments/>
+<name>sc_cat_item_category_df43a23fc3959790ddcbd41d0501312a</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_category"><sc_cat_item_category action="INSERT_OR_UPDATE"><sc_cat_item display_value="Submit a Travel Request">4fe2e6fbc3959790ddcbd41d0501312a</sc_cat_item><sc_category display_value="Can We Help You?">e15706fc0a0a0aa7007fc21e1ab70c2f</sc_category><sys_class_name>sc_cat_item_category</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-28 16:12:38</sys_created_on><sys_id>df43a23fc3959790ddcbd41d0501312a</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Can We Help You?.Submit a Travel Request</sys_name><sys_package display_value="Travel Management" source="x_2348740_travel_0">897da1b6c35d9f50ddcbd41d05013151</sys_package><sys_policy/><sys_scope display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</sys_scope><sys_update_name>sc_cat_item_category_df43a23fc3959790ddcbd41d0501312a</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-28 16:12:38</sys_updated_on></sc_cat_item_category></record_update>]]></payload>
+<payload_hash>1156629983</payload_hash>
+<remote_update_set display_value="TM_S3_US301_RecordProducer_v1">8b8c8689c3e5df90ddcbd41d05013109</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2027-01-01 11:45:37</sys_created_on>
+<sys_id>0f8c8689c3e5df90ddcbd41d0501310c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2bd6cddd50000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2027-01-01 11:45:37</sys_updated_on>
+<table/>
+<target_name>Can We Help You?.Submit a Travel Request</target_name>
+<type>Catalog Item Category</type>
+<update_domain>global</update_domain>
+<update_guid>5343a23fae9597904fe9abc962d3ae31</update_guid>
+<update_guid_history>5343a23fae9597904fe9abc962d3ae31:1156629983</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</application>
+<category>customer</category>
+<comments/>
+<name>sc_cat_item_producer_4fe2e6fbc3959790ddcbd41d0501312a</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sc_cat_item_producer"&gt;&lt;sc_cat_item_producer action="INSERT_OR_UPDATE"&gt;&lt;access_type&gt;restricted&lt;/access_type&gt;&lt;active&gt;true&lt;/active&gt;&lt;allow_edit&gt;false&lt;/allow_edit&gt;&lt;availability&gt;on_desktop&lt;/availability&gt;&lt;billable&gt;false&lt;/billable&gt;&lt;can_cancel&gt;false&lt;/can_cancel&gt;&lt;category display_value="Can We Help You?"&gt;e15706fc0a0a0aa7007fc21e1ab70c2f&lt;/category&gt;&lt;cc_render_type&gt;system&lt;/cc_render_type&gt;&lt;checked_out&gt;false&lt;/checked_out&gt;&lt;cost&gt;0&lt;/cost&gt;&lt;custom_cart/&gt;&lt;delivery_plan display_value="DEFAULT"&gt;523da512c611228900811a37c97c2014&lt;/delivery_plan&gt;&lt;delivery_plan_script/&gt;&lt;delivery_time&gt;1970-01-03 00:00:00&lt;/delivery_time&gt;&lt;description/&gt;&lt;display_price_property&gt;non_zero&lt;/display_price_property&gt;&lt;entitlement_script/&gt;&lt;flow_designer_flow/&gt;&lt;fulfillment_automation_level&gt;unspecified&lt;/fulfillment_automation_level&gt;&lt;group/&gt;&lt;hide_sp&gt;false&lt;/hide_sp&gt;&lt;icon/&gt;&lt;ignore_price&gt;true&lt;/ignore_price&gt;&lt;image/&gt;&lt;legacy&gt;false&lt;/legacy&gt;&lt;location/&gt;&lt;make_item_non_conversational&gt;false&lt;/make_item_non_conversational&gt;&lt;mandatory_attachment&gt;false&lt;/mandatory_attachment&gt;&lt;meta/&gt;&lt;mobile_hide_price&gt;false&lt;/mobile_hide_price&gt;&lt;mobile_picture/&gt;&lt;mobile_picture_type&gt;use_desktop_picture&lt;/mobile_picture_type&gt;&lt;model/&gt;&lt;name&gt;Submit a Travel Request&lt;/name&gt;&lt;no_attachment_v2&gt;false&lt;/no_attachment_v2&gt;&lt;no_cart&gt;false&lt;/no_cart&gt;&lt;no_cart_v2&gt;false&lt;/no_cart_v2&gt;&lt;no_delivery_time_v2&gt;false&lt;/no_delivery_time_v2&gt;&lt;no_order&gt;false&lt;/no_order&gt;&lt;no_order_now&gt;false&lt;/no_order_now&gt;&lt;no_proceed_checkout&gt;false&lt;/no_proceed_checkout&gt;&lt;no_quantity&gt;false&lt;/no_quantity&gt;&lt;no_quantity_v2&gt;false&lt;/no_quantity_v2&gt;&lt;no_save_as_draft&gt;false&lt;/no_save_as_draft&gt;&lt;no_search&gt;false&lt;/no_search&gt;&lt;no_wishlist_v2&gt;false&lt;/no_wishlist_v2&gt;&lt;omit_price&gt;false&lt;/omit_price&gt;&lt;order&gt;0&lt;/order&gt;&lt;ordered_item_link/&gt;&lt;owner display_value="System Administrator"&gt;6816f79cc0a8016401c5a33be04be441&lt;/owner&gt;&lt;picture/&gt;&lt;post_insert_script&gt;&lt;![CDATA[/**
+* This script is executed after the record is generated. 
+* `current` Is the GlideRecord produced by Record Producer. Use `current.update()` to update the record
+* To access the variables, use `producer.var1` where var1 is the name of the variable
+* To access the Record Producer use `cat_item`
+*/]]&gt;&lt;/post_insert_script&gt;&lt;preview&gt;JavaScript: popupOpenStandard("com.glideapp.servicecatalog_cat_item_view.do?v=1&amp;amp;sysparm_id=4fe2e6fbc3959790ddcbd41d0501312a&amp;amp;sysparm_preview=true", "summary");&lt;/preview&gt;&lt;price&gt;0&lt;/price&gt;&lt;published_ref/&gt;&lt;recurring_frequency/&gt;&lt;redirect_url&gt;generated_record&lt;/redirect_url&gt;&lt;request_method/&gt;&lt;roles/&gt;&lt;save_options/&gt;&lt;save_script&gt;&lt;![CDATA[/**
+* This script is executed at every step save in Catalog Builder. 
+* This script is executed before `Script` is executed.
+* `current` Is the GlideRecord produced by Record Producer. 
+* To access the variables, use `producer.var1` where var1 is the name of the variable
+* To access the Record Producer use `cat_item`
+*/]]&gt;&lt;/save_script&gt;&lt;sc_catalogs&gt;e0d08b13c3330100c8b837659bba8fb4&lt;/sc_catalogs&gt;&lt;sc_ic_item_staging/&gt;&lt;sc_ic_version/&gt;&lt;sc_template/&gt;&lt;script&gt;&lt;![CDATA[/** This script is executed before the Record is generated
+* `current`- GlideRecord produced by Record Producer
+* Don't use `current.update()` or `current.insert()` as the record is generated by Record Producer
+* Don't use `current.setValue('sys_class_name', 'xxx')` as this will trigger reparent flow and can cause data loss
+* Avoid `current.setAbortAction()` and generate a separate record
+* Use `producer.var1` to access variables
+*/
+
+current.state = 11; // Sets State to Submitted (matches your custom integer choice value)]]&gt;&lt;/script&gt;&lt;secondary_owners/&gt;&lt;short_description&gt;Request approval for domestic or international business travel.&lt;/short_description&gt;&lt;show_variable_help_on_load&gt;false&lt;/show_variable_help_on_load&gt;&lt;start_closed&gt;false&lt;/start_closed&gt;&lt;state&gt;published&lt;/state&gt;&lt;sys_class_name&gt;sc_cat_item_producer&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-28 16:12:37&lt;/sys_created_on&gt;&lt;sys_id&gt;4fe2e6fbc3959790ddcbd41d0501312a&lt;/sys_id&gt;&lt;sys_mod_count&gt;20&lt;/sys_mod_count&gt;&lt;sys_name&gt;Submit a Travel Request&lt;/sys_name&gt;&lt;sys_package display_value="Travel Management" source="x_2348740_travel_0"&gt;897da1b6c35d9f50ddcbd41d05013151&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Travel Management"&gt;897da1b6c35d9f50ddcbd41d05013151&lt;/sys_scope&gt;&lt;sys_update_name&gt;sc_cat_item_producer_4fe2e6fbc3959790ddcbd41d0501312a&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;system&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-30 05:53:06&lt;/sys_updated_on&gt;&lt;table_name&gt;x_2348740_travel_0_travel_request&lt;/table_name&gt;&lt;taxonomy_topic/&gt;&lt;template/&gt;&lt;template_manager_roles/&gt;&lt;type&gt;item&lt;/type&gt;&lt;use_sc_layout&gt;true&lt;/use_sc_layout&gt;&lt;vendor/&gt;&lt;version&gt;20&lt;/version&gt;&lt;view/&gt;&lt;visible_bundle&gt;true&lt;/visible_bundle&gt;&lt;visible_guide&gt;true&lt;/visible_guide&gt;&lt;visible_standalone&gt;true&lt;/visible_standalone&gt;&lt;workflow/&gt;&lt;/sc_cat_item_producer&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=4fe2e6fbc3959790ddcbd41d0501312a"/&gt;&lt;fx_price action="delete_multiple" query="id=4fe2e6fbc3959790ddcbd41d0501312a"/&gt;&lt;fx_price action="INSERT_OR_UPDATE"&gt;&lt;amount&gt;0&lt;/amount&gt;&lt;currency display_value="USD"&gt;USD&lt;/currency&gt;&lt;field&gt;price&lt;/field&gt;&lt;id&gt;4fe2e6fbc3959790ddcbd41d0501312a&lt;/id&gt;&lt;parent/&gt;&lt;reference_amount&gt;0&lt;/reference_amount&gt;&lt;reference_currency display_value="USD"&gt;USD&lt;/reference_currency&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-28 16:12:37&lt;/sys_created_on&gt;&lt;sys_id&gt;d343a23fc3959790ddcbd41d0501311e&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-28 16:12:37&lt;/sys_updated_on&gt;&lt;table&gt;sc_cat_item_producer&lt;/table&gt;&lt;type&gt;calculated&lt;/type&gt;&lt;/fx_price&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-1257225441</payload_hash>
+<remote_update_set display_value="TM_S3_US301_RecordProducer_v1">8b8c8689c3e5df90ddcbd41d05013109</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2027-01-01 11:45:37</sys_created_on>
+<sys_id>438c8689c3e5df90ddcbd41d0501310d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2c58263fb0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2027-01-01 11:45:37</sys_updated_on>
+<table>x_2348740_travel_0_travel_request</table>
+<target_name>Submit a Travel Request</target_name>
+<type>Record Producer</type>
+<update_domain>global</update_domain>
+<update_guid>73a8229c40219b9000d3c9fdcb3ee4de</update_guid>
+<update_guid_history>73a8229c40219b9000d3c9fdcb3ee4de:-1257225441,2ca7621c50219b90e4ac16377ce31949:-94987,6397221c1f219b90c9db021f46185c51:1814079382,e833e2143a219b901cf606af19f8c10e:-666713545,3f23a214e3219b9017aee8f154bf8887:1147460824,d22362144a219b90706c92d48ad6cc79:-1333332103,1823eed0d3219b9094ed9a88287960bc:480842266,52136ed03b219b90d6f462eb9b0d9c07:-1999950661,a013aad013219b90ed39b3146a3703b5:-185776292,8b222e50ef219b900127fa5dc7ed7ebe:1628398077,e4e16250eb219b90d646ce71c28c563d:-852394850,a6d6aeb312d5979096d6ef27c1358d43:1665982838,23c5ee33edd59790a904eb643ef10f42:723006177,09256aff989597908dfea3ffd515ce06:-1757786750,2584e6bf79959790beb03a0a4f3c3682:56387619,c6446e7ffd959790d6ee81869d1ba71c:1870561988,d824ea7f5f959790a191de871c00d7e7:-610230939,acf3a67fe1959790fb39dc158ec16a2e:1203943430,30b3ae3fef9597901afe400e5246f0e7:-1276849497,6743a23f329597905cdc775d5f8cc34e:537324872,6743a23f51959790f26b022f531c6f3c:-1701322326</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</application>
+<category>customer</category>
+<comments/>
+<name>item_option_new_0e446e7fc3959790ddcbd41d05013111</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="item_option_new"&gt;&lt;item_option_new action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;attributes/&gt;&lt;cat_item display_value="Submit a Travel Request"&gt;4fe2e6fbc3959790ddcbd41d0501312a&lt;/cat_item&gt;&lt;category/&gt;&lt;choice_direction&gt;down&lt;/choice_direction&gt;&lt;choice_field/&gt;&lt;choice_table/&gt;&lt;conversational_label/&gt;&lt;create_roles/&gt;&lt;default_html_value/&gt;&lt;default_value/&gt;&lt;delete_roles/&gt;&lt;delivery_plan/&gt;&lt;description/&gt;&lt;disable_initial_slot_fill&gt;false&lt;/disable_initial_slot_fill&gt;&lt;display_title&gt;false&lt;/display_title&gt;&lt;do_not_select_first&gt;false&lt;/do_not_select_first&gt;&lt;dynamic_default_value/&gt;&lt;dynamic_ref_qual/&gt;&lt;dynamic_value_dot_walk_path/&gt;&lt;dynamic_value_field/&gt;&lt;enable_also_request_for&gt;false&lt;/enable_also_request_for&gt;&lt;example_text/&gt;&lt;field&gt;return_date&lt;/field&gt;&lt;global&gt;false&lt;/global&gt;&lt;help_tag&gt;More information&lt;/help_tag&gt;&lt;help_text/&gt;&lt;hidden&gt;false&lt;/hidden&gt;&lt;hide_on_grid&gt;false&lt;/hide_on_grid&gt;&lt;include_none&gt;false&lt;/include_none&gt;&lt;instructions/&gt;&lt;layout&gt;normal&lt;/layout&gt;&lt;list_table/&gt;&lt;lookup_dependent_question/&gt;&lt;lookup_label/&gt;&lt;lookup_price/&gt;&lt;lookup_source/&gt;&lt;lookup_table/&gt;&lt;lookup_unique&gt;false&lt;/lookup_unique&gt;&lt;lookup_value/&gt;&lt;lux_widget/&gt;&lt;macro/&gt;&lt;macroponent/&gt;&lt;mandatory&gt;true&lt;/mandatory&gt;&lt;map_to_field&gt;true&lt;/map_to_field&gt;&lt;mask_use_confirmation&gt;false&lt;/mask_use_confirmation&gt;&lt;mask_use_encryption&gt;false&lt;/mask_use_encryption&gt;&lt;name&gt;return_date&lt;/name&gt;&lt;no_auto_populate_also_request_for&gt;false&lt;/no_auto_populate_also_request_for&gt;&lt;not_available_conversation&gt;false&lt;/not_available_conversation&gt;&lt;order&gt;300&lt;/order&gt;&lt;post_insert_script/&gt;&lt;price_if_checked&gt;0&lt;/price_if_checked&gt;&lt;pricing_implications&gt;false&lt;/pricing_implications&gt;&lt;published_ref/&gt;&lt;question_text&gt;Return Date&lt;/question_text&gt;&lt;read_only&gt;false&lt;/read_only&gt;&lt;read_roles/&gt;&lt;read_script/&gt;&lt;rec_lookup_price/&gt;&lt;rec_price_if_checked&gt;0&lt;/rec_price_if_checked&gt;&lt;record/&gt;&lt;record_producer_table&gt;x_2348740_travel_0_travel_request&lt;/record_producer_table&gt;&lt;reference/&gt;&lt;reference_qual/&gt;&lt;reference_qual_condition/&gt;&lt;rich_text/&gt;&lt;roles_to_use_also_request_for/&gt;&lt;save_script&gt;&lt;![CDATA[/** This script is executed before the Record is generated
+* `current`- GlideRecord produced by Record Producer
+* Don't use `current.update()` or `current.insert()` as the record is generated by Record Producer
+* Don't use `current.setValue('sys_class_name', 'xxx')` as this will trigger reparent flow and can cause data loss
+* Avoid `current.setAbortAction()` and generate a separate record
+* Use `producer.var1` to access variables
+*/]]&gt;&lt;/save_script&gt;&lt;scale_max&gt;5&lt;/scale_max&gt;&lt;scale_min&gt;0&lt;/scale_min&gt;&lt;show_help&gt;false&lt;/show_help&gt;&lt;show_help_on_load&gt;false&lt;/show_help_on_load&gt;&lt;sp_widget/&gt;&lt;summary_macro/&gt;&lt;sys_class_name&gt;item_option_new&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-28 16:16:55&lt;/sys_created_on&gt;&lt;sys_id&gt;0e446e7fc3959790ddcbd41d05013111&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_name&gt;Return Date&lt;/sys_name&gt;&lt;sys_package display_value="Travel Management" source="x_2348740_travel_0"&gt;897da1b6c35d9f50ddcbd41d05013151&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Travel Management"&gt;897da1b6c35d9f50ddcbd41d05013151&lt;/sys_scope&gt;&lt;sys_update_name&gt;item_option_new_0e446e7fc3959790ddcbd41d05013111&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-30 05:28:58&lt;/sys_updated_on&gt;&lt;table/&gt;&lt;tooltip/&gt;&lt;topic_block/&gt;&lt;type&gt;9&lt;/type&gt;&lt;ui_page/&gt;&lt;unique&gt;false&lt;/unique&gt;&lt;use_dynamic_default&gt;false&lt;/use_dynamic_default&gt;&lt;use_reference_qualifier&gt;simple&lt;/use_reference_qualifier&gt;&lt;validate_regex/&gt;&lt;variable_name/&gt;&lt;variable_set/&gt;&lt;variable_width/&gt;&lt;visibility&gt;1&lt;/visibility&gt;&lt;visible_bundle&gt;true&lt;/visible_bundle&gt;&lt;visible_guide&gt;true&lt;/visible_guide&gt;&lt;visible_standalone&gt;true&lt;/visible_standalone&gt;&lt;visible_summary&gt;true&lt;/visible_summary&gt;&lt;write_roles/&gt;&lt;/item_option_new&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=0e446e7fc3959790ddcbd41d05013111"/&gt;&lt;fx_price action="delete_multiple" query="id=0e446e7fc3959790ddcbd41d05013111"/&gt;&lt;fx_price action="INSERT_OR_UPDATE"&gt;&lt;amount&gt;0&lt;/amount&gt;&lt;currency display_value="USD"&gt;USD&lt;/currency&gt;&lt;field&gt;price_if_checked&lt;/field&gt;&lt;id&gt;0e446e7fc3959790ddcbd41d05013111&lt;/id&gt;&lt;parent/&gt;&lt;reference_amount&gt;0&lt;/reference_amount&gt;&lt;reference_currency display_value="USD"&gt;USD&lt;/reference_currency&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-28 16:16:55&lt;/sys_created_on&gt;&lt;sys_id&gt;82446e7fc3959790ddcbd41d05013113&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-28 16:16:55&lt;/sys_updated_on&gt;&lt;table&gt;item_option_new&lt;/table&gt;&lt;type&gt;calculated&lt;/type&gt;&lt;/fx_price&gt;&lt;fx_price action="INSERT_OR_UPDATE"&gt;&lt;amount&gt;0&lt;/amount&gt;&lt;currency display_value="USD"&gt;USD&lt;/currency&gt;&lt;field&gt;rec_price_if_checked&lt;/field&gt;&lt;id&gt;0e446e7fc3959790ddcbd41d05013111&lt;/id&gt;&lt;parent/&gt;&lt;reference_amount&gt;0&lt;/reference_amount&gt;&lt;reference_currency display_value="USD"&gt;USD&lt;/reference_currency&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-28 16:16:55&lt;/sys_created_on&gt;&lt;sys_id&gt;c2446e7fc3959790ddcbd41d05013112&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-28 16:16:55&lt;/sys_updated_on&gt;&lt;table&gt;item_option_new&lt;/table&gt;&lt;type&gt;calculated&lt;/type&gt;&lt;/fx_price&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-1345763839</payload_hash>
+<remote_update_set display_value="TM_S3_US301_RecordProducer_v1">8b8c8689c3e5df90ddcbd41d05013109</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2027-01-01 11:45:37</sys_created_on>
+<sys_id>4b8c8689c3e5df90ddcbd41d0501310a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2c56c4bba0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2027-01-01 11:45:37</sys_updated_on>
+<table/>
+<target_name>Return Date</target_name>
+<type>Variable</type>
+<update_domain>global</update_domain>
+<update_guid>122362142c219b902e1f8d443256e17e</update_guid>
+<update_guid_history>122362142c219b902e1f8d443256e17e:-1345763839,0a4422bf4c959790cd665d41fa84b225:-1755895030</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</application>
+<category>customer</category>
+<comments/>
+<name>item_option_new_d163a63fc3959790ddcbd41d0501314a</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="item_option_new"&gt;&lt;item_option_new action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;attributes/&gt;&lt;cat_item display_value="Submit a Travel Request"&gt;4fe2e6fbc3959790ddcbd41d0501312a&lt;/cat_item&gt;&lt;category/&gt;&lt;choice_direction&gt;down&lt;/choice_direction&gt;&lt;choice_field/&gt;&lt;choice_table/&gt;&lt;conversational_label/&gt;&lt;create_roles/&gt;&lt;default_html_value/&gt;&lt;default_value/&gt;&lt;delete_roles/&gt;&lt;delivery_plan/&gt;&lt;description/&gt;&lt;disable_initial_slot_fill&gt;false&lt;/disable_initial_slot_fill&gt;&lt;display_title&gt;false&lt;/display_title&gt;&lt;do_not_select_first&gt;false&lt;/do_not_select_first&gt;&lt;dynamic_default_value/&gt;&lt;dynamic_ref_qual/&gt;&lt;dynamic_value_dot_walk_path/&gt;&lt;dynamic_value_field/&gt;&lt;enable_also_request_for&gt;false&lt;/enable_also_request_for&gt;&lt;example_text/&gt;&lt;field&gt;destination&lt;/field&gt;&lt;global&gt;false&lt;/global&gt;&lt;help_tag&gt;More information&lt;/help_tag&gt;&lt;help_text/&gt;&lt;hidden&gt;false&lt;/hidden&gt;&lt;hide_on_grid&gt;false&lt;/hide_on_grid&gt;&lt;include_none&gt;false&lt;/include_none&gt;&lt;instructions/&gt;&lt;layout&gt;normal&lt;/layout&gt;&lt;list_table/&gt;&lt;lookup_dependent_question/&gt;&lt;lookup_label/&gt;&lt;lookup_price/&gt;&lt;lookup_source/&gt;&lt;lookup_table/&gt;&lt;lookup_unique&gt;false&lt;/lookup_unique&gt;&lt;lookup_value/&gt;&lt;lux_widget/&gt;&lt;macro/&gt;&lt;macroponent/&gt;&lt;mandatory&gt;true&lt;/mandatory&gt;&lt;map_to_field&gt;true&lt;/map_to_field&gt;&lt;mask_use_confirmation&gt;false&lt;/mask_use_confirmation&gt;&lt;mask_use_encryption&gt;false&lt;/mask_use_encryption&gt;&lt;name&gt;destination&lt;/name&gt;&lt;no_auto_populate_also_request_for&gt;false&lt;/no_auto_populate_also_request_for&gt;&lt;not_available_conversation&gt;false&lt;/not_available_conversation&gt;&lt;order&gt;101&lt;/order&gt;&lt;post_insert_script/&gt;&lt;price_if_checked&gt;0&lt;/price_if_checked&gt;&lt;pricing_implications&gt;false&lt;/pricing_implications&gt;&lt;published_ref/&gt;&lt;question_text&gt;Destination&lt;/question_text&gt;&lt;read_only&gt;false&lt;/read_only&gt;&lt;read_roles/&gt;&lt;read_script/&gt;&lt;rec_lookup_price/&gt;&lt;rec_price_if_checked&gt;0&lt;/rec_price_if_checked&gt;&lt;record/&gt;&lt;record_producer_table&gt;x_2348740_travel_0_travel_request&lt;/record_producer_table&gt;&lt;reference/&gt;&lt;reference_qual/&gt;&lt;reference_qual_condition/&gt;&lt;rich_text/&gt;&lt;roles_to_use_also_request_for/&gt;&lt;save_script&gt;&lt;![CDATA[/** This script is executed before the Record is generated
+* `current`- GlideRecord produced by Record Producer
+* Don't use `current.update()` or `current.insert()` as the record is generated by Record Producer
+* Don't use `current.setValue('sys_class_name', 'xxx')` as this will trigger reparent flow and can cause data loss
+* Avoid `current.setAbortAction()` and generate a separate record
+* Use `producer.var1` to access variables
+*/]]&gt;&lt;/save_script&gt;&lt;scale_max&gt;5&lt;/scale_max&gt;&lt;scale_min&gt;0&lt;/scale_min&gt;&lt;show_help&gt;false&lt;/show_help&gt;&lt;show_help_on_load&gt;false&lt;/show_help_on_load&gt;&lt;sp_widget/&gt;&lt;summary_macro/&gt;&lt;sys_class_name&gt;item_option_new&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-28 16:14:22&lt;/sys_created_on&gt;&lt;sys_id&gt;d163a63fc3959790ddcbd41d0501314a&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_name&gt;Destination&lt;/sys_name&gt;&lt;sys_package display_value="Travel Management" source="x_2348740_travel_0"&gt;897da1b6c35d9f50ddcbd41d05013151&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Travel Management"&gt;897da1b6c35d9f50ddcbd41d05013151&lt;/sys_scope&gt;&lt;sys_update_name&gt;item_option_new_d163a63fc3959790ddcbd41d0501314a&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-30 05:28:50&lt;/sys_updated_on&gt;&lt;table/&gt;&lt;tooltip/&gt;&lt;topic_block/&gt;&lt;type&gt;6&lt;/type&gt;&lt;ui_page/&gt;&lt;unique&gt;false&lt;/unique&gt;&lt;use_dynamic_default&gt;false&lt;/use_dynamic_default&gt;&lt;use_reference_qualifier&gt;simple&lt;/use_reference_qualifier&gt;&lt;validate_regex/&gt;&lt;variable_name/&gt;&lt;variable_set/&gt;&lt;variable_width/&gt;&lt;visibility&gt;1&lt;/visibility&gt;&lt;visible_bundle&gt;true&lt;/visible_bundle&gt;&lt;visible_guide&gt;true&lt;/visible_guide&gt;&lt;visible_standalone&gt;true&lt;/visible_standalone&gt;&lt;visible_summary&gt;true&lt;/visible_summary&gt;&lt;write_roles/&gt;&lt;/item_option_new&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=d163a63fc3959790ddcbd41d0501314a"/&gt;&lt;fx_price action="delete_multiple" query="id=d163a63fc3959790ddcbd41d0501314a"/&gt;&lt;fx_price action="INSERT_OR_UPDATE"&gt;&lt;amount&gt;0&lt;/amount&gt;&lt;currency display_value="USD"&gt;USD&lt;/currency&gt;&lt;field&gt;price_if_checked&lt;/field&gt;&lt;id&gt;d163a63fc3959790ddcbd41d0501314a&lt;/id&gt;&lt;parent/&gt;&lt;reference_amount&gt;0&lt;/reference_amount&gt;&lt;reference_currency display_value="USD"&gt;USD&lt;/reference_currency&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-28 16:14:22&lt;/sys_created_on&gt;&lt;sys_id&gt;b4b3ae3fc3959790ddcbd41d050131e9&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-28 16:14:22&lt;/sys_updated_on&gt;&lt;table&gt;item_option_new&lt;/table&gt;&lt;type&gt;calculated&lt;/type&gt;&lt;/fx_price&gt;&lt;fx_price action="INSERT_OR_UPDATE"&gt;&lt;amount&gt;0&lt;/amount&gt;&lt;currency display_value="USD"&gt;USD&lt;/currency&gt;&lt;field&gt;rec_price_if_checked&lt;/field&gt;&lt;id&gt;d163a63fc3959790ddcbd41d0501314a&lt;/id&gt;&lt;parent/&gt;&lt;reference_amount&gt;0&lt;/reference_amount&gt;&lt;reference_currency display_value="USD"&gt;USD&lt;/reference_currency&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-28 16:14:22&lt;/sys_created_on&gt;&lt;sys_id&gt;7cb3ae3fc3959790ddcbd41d050131e8&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-28 16:14:22&lt;/sys_updated_on&gt;&lt;table&gt;item_option_new&lt;/table&gt;&lt;type&gt;calculated&lt;/type&gt;&lt;/fx_price&gt;&lt;/record_update&gt;</payload>
+<payload_hash>295800423</payload_hash>
+<remote_update_set display_value="TM_S3_US301_RecordProducer_v1">8b8c8689c3e5df90ddcbd41d05013109</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2027-01-01 11:45:37</sys_created_on>
+<sys_id>4f8c8689c3e5df90ddcbd41d0501310b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2c56c2d710000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2027-01-01 11:45:37</sys_updated_on>
+<table/>
+<target_name>Destination</target_name>
+<type>Variable</type>
+<update_domain>global</update_domain>
+<update_guid>d023eed0bd219b908a3e04d95b1abeda</update_guid>
+<update_guid_history>d023eed0bd219b908a3e04d95b1abeda:295800423,34b3ae3fd09597904da44342300742fa:193694223</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</application>
+<category>customer</category>
+<comments/>
+<name>item_option_new_ecf3227fc3959790ddcbd41d05013142</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="item_option_new"&gt;&lt;item_option_new action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;attributes/&gt;&lt;cat_item display_value="Submit a Travel Request"&gt;4fe2e6fbc3959790ddcbd41d0501312a&lt;/cat_item&gt;&lt;category/&gt;&lt;choice_direction&gt;down&lt;/choice_direction&gt;&lt;choice_field&gt;travel_type&lt;/choice_field&gt;&lt;choice_table&gt;x_2348740_travel_0_travel_request&lt;/choice_table&gt;&lt;conversational_label/&gt;&lt;create_roles/&gt;&lt;default_html_value/&gt;&lt;default_value/&gt;&lt;delete_roles/&gt;&lt;delivery_plan/&gt;&lt;description/&gt;&lt;disable_initial_slot_fill&gt;false&lt;/disable_initial_slot_fill&gt;&lt;display_title&gt;false&lt;/display_title&gt;&lt;do_not_select_first&gt;false&lt;/do_not_select_first&gt;&lt;dynamic_default_value/&gt;&lt;dynamic_ref_qual/&gt;&lt;dynamic_value_dot_walk_path/&gt;&lt;dynamic_value_field/&gt;&lt;enable_also_request_for&gt;false&lt;/enable_also_request_for&gt;&lt;example_text/&gt;&lt;field&gt;travel_type&lt;/field&gt;&lt;global&gt;false&lt;/global&gt;&lt;help_tag&gt;More information&lt;/help_tag&gt;&lt;help_text/&gt;&lt;hidden&gt;false&lt;/hidden&gt;&lt;hide_on_grid&gt;false&lt;/hide_on_grid&gt;&lt;include_none&gt;false&lt;/include_none&gt;&lt;instructions/&gt;&lt;layout&gt;normal&lt;/layout&gt;&lt;list_table/&gt;&lt;lookup_dependent_question/&gt;&lt;lookup_label/&gt;&lt;lookup_price/&gt;&lt;lookup_source/&gt;&lt;lookup_table/&gt;&lt;lookup_unique&gt;false&lt;/lookup_unique&gt;&lt;lookup_value/&gt;&lt;lux_widget/&gt;&lt;macro/&gt;&lt;macroponent/&gt;&lt;mandatory&gt;true&lt;/mandatory&gt;&lt;map_to_field&gt;true&lt;/map_to_field&gt;&lt;mask_use_confirmation&gt;false&lt;/mask_use_confirmation&gt;&lt;mask_use_encryption&gt;false&lt;/mask_use_encryption&gt;&lt;name&gt;travel_type&lt;/name&gt;&lt;no_auto_populate_also_request_for&gt;false&lt;/no_auto_populate_also_request_for&gt;&lt;not_available_conversation&gt;false&lt;/not_available_conversation&gt;&lt;order&gt;100&lt;/order&gt;&lt;post_insert_script/&gt;&lt;price_if_checked&gt;0&lt;/price_if_checked&gt;&lt;pricing_implications&gt;false&lt;/pricing_implications&gt;&lt;published_ref/&gt;&lt;question_text&gt;Travel Type&lt;/question_text&gt;&lt;read_only&gt;false&lt;/read_only&gt;&lt;read_roles/&gt;&lt;read_script/&gt;&lt;rec_lookup_price/&gt;&lt;rec_price_if_checked&gt;0&lt;/rec_price_if_checked&gt;&lt;record/&gt;&lt;record_producer_table&gt;x_2348740_travel_0_travel_request&lt;/record_producer_table&gt;&lt;reference/&gt;&lt;reference_qual/&gt;&lt;reference_qual_condition/&gt;&lt;rich_text/&gt;&lt;roles_to_use_also_request_for/&gt;&lt;save_script&gt;&lt;![CDATA[/** This script is executed before the Record is generated
+* `current`- GlideRecord produced by Record Producer
+* Don't use `current.update()` or `current.insert()` as the record is generated by Record Producer
+* Don't use `current.setValue('sys_class_name', 'xxx')` as this will trigger reparent flow and can cause data loss
+* Avoid `current.setAbortAction()` and generate a separate record
+* Use `producer.var1` to access variables
+*/]]&gt;&lt;/save_script&gt;&lt;scale_max&gt;5&lt;/scale_max&gt;&lt;scale_min&gt;0&lt;/scale_min&gt;&lt;show_help&gt;false&lt;/show_help&gt;&lt;show_help_on_load&gt;false&lt;/show_help_on_load&gt;&lt;sp_widget/&gt;&lt;summary_macro/&gt;&lt;sys_class_name&gt;item_option_new&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-28 16:15:26&lt;/sys_created_on&gt;&lt;sys_id&gt;ecf3227fc3959790ddcbd41d05013142&lt;/sys_id&gt;&lt;sys_mod_count&gt;2&lt;/sys_mod_count&gt;&lt;sys_name&gt;Travel Type&lt;/sys_name&gt;&lt;sys_package display_value="Travel Management" source="x_2348740_travel_0"&gt;897da1b6c35d9f50ddcbd41d05013151&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Travel Management"&gt;897da1b6c35d9f50ddcbd41d05013151&lt;/sys_scope&gt;&lt;sys_update_name&gt;item_option_new_ecf3227fc3959790ddcbd41d05013142&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-30 05:28:35&lt;/sys_updated_on&gt;&lt;table/&gt;&lt;tooltip/&gt;&lt;topic_block/&gt;&lt;type&gt;5&lt;/type&gt;&lt;ui_page/&gt;&lt;unique&gt;false&lt;/unique&gt;&lt;use_dynamic_default&gt;false&lt;/use_dynamic_default&gt;&lt;use_reference_qualifier&gt;simple&lt;/use_reference_qualifier&gt;&lt;validate_regex/&gt;&lt;variable_name/&gt;&lt;variable_set/&gt;&lt;variable_width/&gt;&lt;visibility&gt;1&lt;/visibility&gt;&lt;visible_bundle&gt;true&lt;/visible_bundle&gt;&lt;visible_guide&gt;true&lt;/visible_guide&gt;&lt;visible_standalone&gt;true&lt;/visible_standalone&gt;&lt;visible_summary&gt;true&lt;/visible_summary&gt;&lt;write_roles/&gt;&lt;/item_option_new&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=ecf3227fc3959790ddcbd41d05013142"/&gt;&lt;fx_price action="delete_multiple" query="id=ecf3227fc3959790ddcbd41d05013142"/&gt;&lt;fx_price action="INSERT_OR_UPDATE"&gt;&lt;amount&gt;0&lt;/amount&gt;&lt;currency display_value="USD"&gt;USD&lt;/currency&gt;&lt;field&gt;price_if_checked&lt;/field&gt;&lt;id&gt;ecf3227fc3959790ddcbd41d05013142&lt;/id&gt;&lt;parent/&gt;&lt;reference_amount&gt;0&lt;/reference_amount&gt;&lt;reference_currency display_value="USD"&gt;USD&lt;/reference_currency&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-28 16:15:26&lt;/sys_created_on&gt;&lt;sys_id&gt;64f3227fc3959790ddcbd41d05013144&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-28 16:15:26&lt;/sys_updated_on&gt;&lt;table&gt;item_option_new&lt;/table&gt;&lt;type&gt;calculated&lt;/type&gt;&lt;/fx_price&gt;&lt;fx_price action="INSERT_OR_UPDATE"&gt;&lt;amount&gt;0&lt;/amount&gt;&lt;currency display_value="USD"&gt;USD&lt;/currency&gt;&lt;field&gt;rec_price_if_checked&lt;/field&gt;&lt;id&gt;ecf3227fc3959790ddcbd41d05013142&lt;/id&gt;&lt;parent/&gt;&lt;reference_amount&gt;0&lt;/reference_amount&gt;&lt;reference_currency display_value="USD"&gt;USD&lt;/reference_currency&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-28 16:15:26&lt;/sys_created_on&gt;&lt;sys_id&gt;a4f3227fc3959790ddcbd41d05013143&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-28 16:15:26&lt;/sys_updated_on&gt;&lt;table&gt;item_option_new&lt;/table&gt;&lt;type&gt;calculated&lt;/type&gt;&lt;/fx_price&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-1616444108</payload_hash>
+<remote_update_set display_value="TM_S3_US301_RecordProducer_v1">8b8c8689c3e5df90ddcbd41d05013109</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2027-01-01 11:45:37</sys_created_on>
+<sys_id>838c8689c3e5df90ddcbd41d0501310c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2c56bf2ad0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2027-01-01 11:45:37</sys_updated_on>
+<table/>
+<target_name>Travel Type</target_name>
+<type>Variable</type>
+<update_domain>global</update_domain>
+<update_guid>fc13aad0f8219b90e9844df468e58bb9</update_guid>
+<update_guid_history>fc13aad0f8219b90e9844df468e58bb9:-1616444108,e0e16250e9219b90fc87ac47931c3043:1923802683,e8f3a67f83959790bfe369fe36f98534:1509749298</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</application>
+<category>customer</category>
+<comments/>
+<name>item_option_new_3825aebfc3959790ddcbd41d050131bb</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="item_option_new"&gt;&lt;item_option_new action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;attributes/&gt;&lt;cat_item display_value="Submit a Travel Request"&gt;4fe2e6fbc3959790ddcbd41d0501312a&lt;/cat_item&gt;&lt;category/&gt;&lt;choice_direction&gt;down&lt;/choice_direction&gt;&lt;choice_field/&gt;&lt;choice_table/&gt;&lt;conversational_label/&gt;&lt;create_roles/&gt;&lt;default_html_value/&gt;&lt;default_value/&gt;&lt;delete_roles/&gt;&lt;delivery_plan/&gt;&lt;description/&gt;&lt;disable_initial_slot_fill&gt;false&lt;/disable_initial_slot_fill&gt;&lt;display_title&gt;false&lt;/display_title&gt;&lt;do_not_select_first&gt;false&lt;/do_not_select_first&gt;&lt;dynamic_default_value/&gt;&lt;dynamic_ref_qual/&gt;&lt;dynamic_value_dot_walk_path/&gt;&lt;dynamic_value_field/&gt;&lt;enable_also_request_for&gt;false&lt;/enable_also_request_for&gt;&lt;example_text/&gt;&lt;field&gt;business_justification&lt;/field&gt;&lt;global&gt;false&lt;/global&gt;&lt;help_tag&gt;More information&lt;/help_tag&gt;&lt;help_text/&gt;&lt;hidden&gt;false&lt;/hidden&gt;&lt;hide_on_grid&gt;false&lt;/hide_on_grid&gt;&lt;include_none&gt;false&lt;/include_none&gt;&lt;instructions/&gt;&lt;layout&gt;normal&lt;/layout&gt;&lt;list_table/&gt;&lt;lookup_dependent_question/&gt;&lt;lookup_label/&gt;&lt;lookup_price/&gt;&lt;lookup_source/&gt;&lt;lookup_table/&gt;&lt;lookup_unique&gt;false&lt;/lookup_unique&gt;&lt;lookup_value/&gt;&lt;lux_widget/&gt;&lt;macro/&gt;&lt;macroponent/&gt;&lt;mandatory&gt;false&lt;/mandatory&gt;&lt;map_to_field&gt;true&lt;/map_to_field&gt;&lt;mask_use_confirmation&gt;false&lt;/mask_use_confirmation&gt;&lt;mask_use_encryption&gt;false&lt;/mask_use_encryption&gt;&lt;name&gt;business_justification&lt;/name&gt;&lt;no_auto_populate_also_request_for&gt;false&lt;/no_auto_populate_also_request_for&gt;&lt;not_available_conversation&gt;false&lt;/not_available_conversation&gt;&lt;order&gt;500&lt;/order&gt;&lt;post_insert_script/&gt;&lt;price_if_checked&gt;0&lt;/price_if_checked&gt;&lt;pricing_implications&gt;false&lt;/pricing_implications&gt;&lt;published_ref/&gt;&lt;question_text&gt;Business Justification&lt;/question_text&gt;&lt;read_only&gt;false&lt;/read_only&gt;&lt;read_roles/&gt;&lt;read_script/&gt;&lt;rec_lookup_price/&gt;&lt;rec_price_if_checked&gt;0&lt;/rec_price_if_checked&gt;&lt;record/&gt;&lt;record_producer_table&gt;x_2348740_travel_0_travel_request&lt;/record_producer_table&gt;&lt;reference/&gt;&lt;reference_qual/&gt;&lt;reference_qual_condition/&gt;&lt;rich_text/&gt;&lt;roles_to_use_also_request_for/&gt;&lt;save_script&gt;&lt;![CDATA[/** This script is executed before the Record is generated
+* `current`- GlideRecord produced by Record Producer
+* Don't use `current.update()` or `current.insert()` as the record is generated by Record Producer
+* Don't use `current.setValue('sys_class_name', 'xxx')` as this will trigger reparent flow and can cause data loss
+* Avoid `current.setAbortAction()` and generate a separate record
+* Use `producer.var1` to access variables
+*/]]&gt;&lt;/save_script&gt;&lt;scale_max&gt;5&lt;/scale_max&gt;&lt;scale_min&gt;0&lt;/scale_min&gt;&lt;show_help&gt;false&lt;/show_help&gt;&lt;show_help_on_load&gt;false&lt;/show_help_on_load&gt;&lt;sp_widget/&gt;&lt;summary_macro/&gt;&lt;sys_class_name&gt;item_option_new&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-28 16:20:39&lt;/sys_created_on&gt;&lt;sys_id&gt;3825aebfc3959790ddcbd41d050131bb&lt;/sys_id&gt;&lt;sys_mod_count&gt;2&lt;/sys_mod_count&gt;&lt;sys_name&gt;Business Justification&lt;/sys_name&gt;&lt;sys_package display_value="Travel Management" source="x_2348740_travel_0"&gt;897da1b6c35d9f50ddcbd41d05013151&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Travel Management"&gt;897da1b6c35d9f50ddcbd41d05013151&lt;/sys_scope&gt;&lt;sys_update_name&gt;item_option_new_3825aebfc3959790ddcbd41d050131bb&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-30 05:29:08&lt;/sys_updated_on&gt;&lt;table/&gt;&lt;tooltip/&gt;&lt;topic_block/&gt;&lt;type&gt;2&lt;/type&gt;&lt;ui_page/&gt;&lt;unique&gt;false&lt;/unique&gt;&lt;use_dynamic_default&gt;false&lt;/use_dynamic_default&gt;&lt;use_reference_qualifier&gt;simple&lt;/use_reference_qualifier&gt;&lt;validate_regex/&gt;&lt;variable_name/&gt;&lt;variable_set/&gt;&lt;variable_width/&gt;&lt;visibility&gt;1&lt;/visibility&gt;&lt;visible_bundle&gt;true&lt;/visible_bundle&gt;&lt;visible_guide&gt;true&lt;/visible_guide&gt;&lt;visible_standalone&gt;true&lt;/visible_standalone&gt;&lt;visible_summary&gt;true&lt;/visible_summary&gt;&lt;write_roles/&gt;&lt;/item_option_new&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=3825aebfc3959790ddcbd41d050131bb"/&gt;&lt;fx_price action="delete_multiple" query="id=3825aebfc3959790ddcbd41d050131bb"/&gt;&lt;fx_price action="INSERT_OR_UPDATE"&gt;&lt;amount&gt;0&lt;/amount&gt;&lt;currency display_value="USD"&gt;USD&lt;/currency&gt;&lt;field&gt;price_if_checked&lt;/field&gt;&lt;id&gt;3825aebfc3959790ddcbd41d050131bb&lt;/id&gt;&lt;parent/&gt;&lt;reference_amount&gt;0&lt;/reference_amount&gt;&lt;reference_currency display_value="USD"&gt;USD&lt;/reference_currency&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-28 16:20:39&lt;/sys_created_on&gt;&lt;sys_id&gt;bc25aebfc3959790ddcbd41d050131bc&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-28 16:20:39&lt;/sys_updated_on&gt;&lt;table&gt;item_option_new&lt;/table&gt;&lt;type&gt;calculated&lt;/type&gt;&lt;/fx_price&gt;&lt;fx_price action="INSERT_OR_UPDATE"&gt;&lt;amount&gt;0&lt;/amount&gt;&lt;currency display_value="USD"&gt;USD&lt;/currency&gt;&lt;field&gt;rec_price_if_checked&lt;/field&gt;&lt;id&gt;3825aebfc3959790ddcbd41d050131bb&lt;/id&gt;&lt;parent/&gt;&lt;reference_amount&gt;0&lt;/reference_amount&gt;&lt;reference_currency display_value="USD"&gt;USD&lt;/reference_currency&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-28 16:20:39&lt;/sys_created_on&gt;&lt;sys_id&gt;fc25aebfc3959790ddcbd41d050131bb&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-28 16:20:39&lt;/sys_updated_on&gt;&lt;table&gt;item_option_new&lt;/table&gt;&lt;type&gt;calculated&lt;/type&gt;&lt;/fx_price&gt;&lt;/record_update&gt;</payload>
+<payload_hash>1791361225</payload_hash>
+<remote_update_set display_value="TM_S3_US301_RecordProducer_v1">8b8c8689c3e5df90ddcbd41d05013109</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2027-01-01 11:45:37</sys_created_on>
+<sys_id>8f8c8689c3e5df90ddcbd41d0501310a</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2c56c71f20000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2027-01-01 11:45:37</sys_updated_on>
+<table/>
+<target_name>Business Justification</target_name>
+<type>Variable</type>
+<update_domain>global</update_domain>
+<update_guid>2833e21465219b906148b8b018ff1a13</update_guid>
+<update_guid_history>2833e21465219b906148b8b018ff1a13:1791361225,43222e502f219b90d86727d4abe595d0:734686484,c5256aff28959790acae228d04aa0d0c:733558009</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</application>
+<category>customer</category>
+<comments/>
+<name>item_option_new_6984e6bfc3959790ddcbd41d05013177</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="item_option_new"&gt;&lt;item_option_new action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;attributes/&gt;&lt;cat_item display_value="Submit a Travel Request"&gt;4fe2e6fbc3959790ddcbd41d0501312a&lt;/cat_item&gt;&lt;category/&gt;&lt;choice_direction&gt;down&lt;/choice_direction&gt;&lt;choice_field/&gt;&lt;choice_table/&gt;&lt;conversational_label/&gt;&lt;create_roles/&gt;&lt;default_html_value/&gt;&lt;default_value/&gt;&lt;delete_roles/&gt;&lt;delivery_plan/&gt;&lt;description/&gt;&lt;disable_initial_slot_fill&gt;false&lt;/disable_initial_slot_fill&gt;&lt;display_title&gt;false&lt;/display_title&gt;&lt;do_not_select_first&gt;false&lt;/do_not_select_first&gt;&lt;dynamic_default_value/&gt;&lt;dynamic_ref_qual/&gt;&lt;dynamic_value_dot_walk_path/&gt;&lt;dynamic_value_field/&gt;&lt;enable_also_request_for&gt;false&lt;/enable_also_request_for&gt;&lt;example_text/&gt;&lt;field&gt;estimated_cost&lt;/field&gt;&lt;global&gt;false&lt;/global&gt;&lt;help_tag&gt;More information&lt;/help_tag&gt;&lt;help_text/&gt;&lt;hidden&gt;false&lt;/hidden&gt;&lt;hide_on_grid&gt;false&lt;/hide_on_grid&gt;&lt;include_none&gt;false&lt;/include_none&gt;&lt;instructions/&gt;&lt;layout&gt;normal&lt;/layout&gt;&lt;list_table/&gt;&lt;lookup_dependent_question/&gt;&lt;lookup_label/&gt;&lt;lookup_price/&gt;&lt;lookup_source/&gt;&lt;lookup_table/&gt;&lt;lookup_unique&gt;false&lt;/lookup_unique&gt;&lt;lookup_value/&gt;&lt;lux_widget/&gt;&lt;macro/&gt;&lt;macroponent/&gt;&lt;mandatory&gt;true&lt;/mandatory&gt;&lt;map_to_field&gt;true&lt;/map_to_field&gt;&lt;mask_use_confirmation&gt;false&lt;/mask_use_confirmation&gt;&lt;mask_use_encryption&gt;false&lt;/mask_use_encryption&gt;&lt;name&gt;estimated_cost&lt;/name&gt;&lt;no_auto_populate_also_request_for&gt;false&lt;/no_auto_populate_also_request_for&gt;&lt;not_available_conversation&gt;false&lt;/not_available_conversation&gt;&lt;order&gt;400&lt;/order&gt;&lt;post_insert_script/&gt;&lt;price_if_checked&gt;0&lt;/price_if_checked&gt;&lt;pricing_implications&gt;false&lt;/pricing_implications&gt;&lt;published_ref/&gt;&lt;question_text&gt;Estimated Cost&lt;/question_text&gt;&lt;read_only&gt;false&lt;/read_only&gt;&lt;read_roles/&gt;&lt;read_script/&gt;&lt;rec_lookup_price/&gt;&lt;rec_price_if_checked&gt;0&lt;/rec_price_if_checked&gt;&lt;record/&gt;&lt;record_producer_table&gt;x_2348740_travel_0_travel_request&lt;/record_producer_table&gt;&lt;reference/&gt;&lt;reference_qual/&gt;&lt;reference_qual_condition/&gt;&lt;rich_text/&gt;&lt;roles_to_use_also_request_for/&gt;&lt;save_script&gt;&lt;![CDATA[/** This script is executed before the Record is generated
+* `current`- GlideRecord produced by Record Producer
+* Don't use `current.update()` or `current.insert()` as the record is generated by Record Producer
+* Don't use `current.setValue('sys_class_name', 'xxx')` as this will trigger reparent flow and can cause data loss
+* Avoid `current.setAbortAction()` and generate a separate record
+* Use `producer.var1` to access variables
+*/]]&gt;&lt;/save_script&gt;&lt;scale_max&gt;5&lt;/scale_max&gt;&lt;scale_min&gt;0&lt;/scale_min&gt;&lt;show_help&gt;false&lt;/show_help&gt;&lt;show_help_on_load&gt;false&lt;/show_help_on_load&gt;&lt;sp_widget/&gt;&lt;summary_macro/&gt;&lt;sys_class_name&gt;item_option_new&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-28 16:17:58&lt;/sys_created_on&gt;&lt;sys_id&gt;6984e6bfc3959790ddcbd41d05013177&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_name&gt;Estimated Cost&lt;/sys_name&gt;&lt;sys_package display_value="Travel Management" source="x_2348740_travel_0"&gt;897da1b6c35d9f50ddcbd41d05013151&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Travel Management"&gt;897da1b6c35d9f50ddcbd41d05013151&lt;/sys_scope&gt;&lt;sys_update_name&gt;item_option_new_6984e6bfc3959790ddcbd41d05013177&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-30 05:29:04&lt;/sys_updated_on&gt;&lt;table/&gt;&lt;tooltip/&gt;&lt;topic_block/&gt;&lt;type&gt;6&lt;/type&gt;&lt;ui_page/&gt;&lt;unique&gt;false&lt;/unique&gt;&lt;use_dynamic_default&gt;false&lt;/use_dynamic_default&gt;&lt;use_reference_qualifier&gt;simple&lt;/use_reference_qualifier&gt;&lt;validate_regex/&gt;&lt;variable_name/&gt;&lt;variable_set/&gt;&lt;variable_width/&gt;&lt;visibility&gt;1&lt;/visibility&gt;&lt;visible_bundle&gt;true&lt;/visible_bundle&gt;&lt;visible_guide&gt;true&lt;/visible_guide&gt;&lt;visible_standalone&gt;true&lt;/visible_standalone&gt;&lt;visible_summary&gt;true&lt;/visible_summary&gt;&lt;write_roles/&gt;&lt;/item_option_new&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=6984e6bfc3959790ddcbd41d05013177"/&gt;&lt;fx_price action="delete_multiple" query="id=6984e6bfc3959790ddcbd41d05013177"/&gt;&lt;fx_price action="INSERT_OR_UPDATE"&gt;&lt;amount&gt;0&lt;/amount&gt;&lt;currency display_value="USD"&gt;USD&lt;/currency&gt;&lt;field&gt;price_if_checked&lt;/field&gt;&lt;id&gt;6984e6bfc3959790ddcbd41d05013177&lt;/id&gt;&lt;parent/&gt;&lt;reference_amount&gt;0&lt;/reference_amount&gt;&lt;reference_currency display_value="USD"&gt;USD&lt;/reference_currency&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-28 16:17:58&lt;/sys_created_on&gt;&lt;sys_id&gt;ed84e6bfc3959790ddcbd41d05013178&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-28 16:17:58&lt;/sys_updated_on&gt;&lt;table&gt;item_option_new&lt;/table&gt;&lt;type&gt;calculated&lt;/type&gt;&lt;/fx_price&gt;&lt;fx_price action="INSERT_OR_UPDATE"&gt;&lt;amount&gt;0&lt;/amount&gt;&lt;currency display_value="USD"&gt;USD&lt;/currency&gt;&lt;field&gt;rec_price_if_checked&lt;/field&gt;&lt;id&gt;6984e6bfc3959790ddcbd41d05013177&lt;/id&gt;&lt;parent/&gt;&lt;reference_amount&gt;0&lt;/reference_amount&gt;&lt;reference_currency display_value="USD"&gt;USD&lt;/reference_currency&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-28 16:17:58&lt;/sys_created_on&gt;&lt;sys_id&gt;2184e6bfc3959790ddcbd41d05013178&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-28 16:17:58&lt;/sys_updated_on&gt;&lt;table&gt;item_option_new&lt;/table&gt;&lt;type&gt;calculated&lt;/type&gt;&lt;/fx_price&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-304110419</payload_hash>
+<remote_update_set display_value="TM_S3_US301_RecordProducer_v1">8b8c8689c3e5df90ddcbd41d05013109</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2027-01-01 11:45:37</sys_created_on>
+<sys_id>c38c8689c3e5df90ddcbd41d0501310b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2c56c65ae0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2027-01-01 11:45:37</sys_updated_on>
+<table/>
+<target_name>Estimated Cost</target_name>
+<type>Variable</type>
+<update_domain>global</update_domain>
+<update_guid>7b23a21442219b90aad8a563bb77738c</update_guid>
+<update_guid_history>7b23a21442219b90aad8a563bb77738c:-304110419,e184e6bffd9597907b93fdc287ff6088:-1251744297</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</application>
+<category>customer</category>
+<comments/>
+<name>sc_cat_item_catalog_5b43a23fc3959790ddcbd41d05013122</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_catalog"><sc_cat_item_catalog action="INSERT_OR_UPDATE"><sc_cat_item display_value="Submit a Travel Request">4fe2e6fbc3959790ddcbd41d0501312a</sc_cat_item><sc_catalog display_value="Service Catalog">e0d08b13c3330100c8b837659bba8fb4</sc_catalog><sys_class_name>sc_cat_item_catalog</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-28 16:12:38</sys_created_on><sys_id>5b43a23fc3959790ddcbd41d05013122</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Service Catalog.Submit a Travel Request</sys_name><sys_package display_value="Travel Management" source="x_2348740_travel_0">897da1b6c35d9f50ddcbd41d05013151</sys_package><sys_policy/><sys_scope display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</sys_scope><sys_update_name>sc_cat_item_catalog_5b43a23fc3959790ddcbd41d05013122</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-28 16:12:38</sys_updated_on></sc_cat_item_catalog></record_update>]]></payload>
+<payload_hash>-839795445</payload_hash>
+<remote_update_set display_value="TM_S3_US301_RecordProducer_v1">8b8c8689c3e5df90ddcbd41d05013109</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2027-01-01 11:45:37</sys_created_on>
+<sys_id>c78c8689c3e5df90ddcbd41d0501310c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2bd6cdd860000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2027-01-01 11:45:37</sys_updated_on>
+<table/>
+<target_name>Service Catalog.Submit a Travel Request</target_name>
+<type>Catalog Items Catalog</type>
+<update_domain>global</update_domain>
+<update_guid>5f43a23f42959790ff94a65c25159728</update_guid>
+<update_guid_history>5f43a23f42959790ff94a65c25159728:-839795445</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</application>
+<category>customer</category>
+<comments/>
+<name>catalog_ui_policy_26952a33c3d59790ddcbd41d050131e1</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="catalog_ui_policy"&gt;&lt;catalog_ui_policy action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;applies_catalog&gt;true&lt;/applies_catalog&gt;&lt;applies_req_item&gt;false&lt;/applies_req_item&gt;&lt;applies_sc_task&gt;false&lt;/applies_sc_task&gt;&lt;applies_target_record&gt;false&lt;/applies_target_record&gt;&lt;applies_to&gt;item&lt;/applies_to&gt;&lt;catalog_conditions&gt;IO:6984e6bfc3959790ddcbd41d05013177&amp;gt;=500^EQ&lt;/catalog_conditions&gt;&lt;catalog_item display_value="Submit a Travel Request"&gt;4fe2e6fbc3959790ddcbd41d0501312a&lt;/catalog_item&gt;&lt;conditions/&gt;&lt;description/&gt;&lt;global&gt;true&lt;/global&gt;&lt;inherit&gt;false&lt;/inherit&gt;&lt;isolate_script&gt;true&lt;/isolate_script&gt;&lt;model_id/&gt;&lt;model_table/&gt;&lt;on_load&gt;true&lt;/on_load&gt;&lt;order&gt;100&lt;/order&gt;&lt;published_ref/&gt;&lt;reverse_if_false&gt;true&lt;/reverse_if_false&gt;&lt;run_scripts&gt;false&lt;/run_scripts&gt;&lt;script_false&gt;&lt;![CDATA[function onCondition() {
+
+}]]&gt;&lt;/script_false&gt;&lt;script_true&gt;&lt;![CDATA[function onCondition() {
+
+}]]&gt;&lt;/script_true&gt;&lt;set_values/&gt;&lt;short_description&gt;Require Business Justification for Cost &amp;gt; 500&lt;/short_description&gt;&lt;sys_class_name&gt;catalog_ui_policy&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-28 16:23:34&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;26952a33c3d59790ddcbd41d050131e1&lt;/sys_id&gt;&lt;sys_mod_count&gt;2&lt;/sys_mod_count&gt;&lt;sys_name&gt;Require Business Justification for Cost &amp;gt; 500&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Travel Management" source="x_2348740_travel_0"&gt;897da1b6c35d9f50ddcbd41d05013151&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Travel Management"&gt;897da1b6c35d9f50ddcbd41d05013151&lt;/sys_scope&gt;&lt;sys_update_name&gt;catalog_ui_policy_26952a33c3d59790ddcbd41d050131e1&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-30 05:53:06&lt;/sys_updated_on&gt;&lt;table/&gt;&lt;ui_type&gt;0&lt;/ui_type&gt;&lt;va_supported&gt;true&lt;/va_supported&gt;&lt;variable_set/&gt;&lt;view/&gt;&lt;/catalog_ui_policy&gt;&lt;/record_update&gt;</payload>
+<payload_hash>740957971</payload_hash>
+<remote_update_set display_value="TM_S3_US301_RecordProducer_v1">8b8c8689c3e5df90ddcbd41d05013109</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2027-01-01 11:45:37</sys_created_on>
+<sys_id>cf8c8689c3e5df90ddcbd41d05013109</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2c58264240000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2027-01-01 11:45:37</sys_updated_on>
+<table/>
+<target_name>Require Business Justification for Cost &gt; 500</target_name>
+<type>Catalog UI Policy</type>
+<update_domain>global</update_domain>
+<update_guid>fba8229cd5219b90cdadccfa1507c3e1</update_guid>
+<update_guid_history>fba8229cd5219b90cdadccfa1507c3e1:740957971,a4a7621c04219b904b5644d976d51d4d:486269134,a3c5ee33b9d59790a71181ca366ac246:740957971</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</application>
+<category>customer</category>
+<comments/>
+<name>par_dashboard_canvas_3a8a4a85c3e5df90ddcbd41d0501315e</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_canvas"><par_dashboard_canvas action="INSERT_OR_UPDATE"><dashboard display_value="Travel Manager Dashboard">6e8a4685c3e5df90ddcbd41d050131c5</dashboard><dashboard_tab/><layout>[]</layout><sys_class_name>par_dashboard_canvas</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2027-01-01 11:36:51</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>3a8a4a85c3e5df90ddcbd41d0501315e</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Travel Management" source="x_2348740_travel_0">897da1b6c35d9f50ddcbd41d05013151</sys_package><sys_policy/><sys_scope display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</sys_scope><sys_update_name>par_dashboard_canvas_3a8a4a85c3e5df90ddcbd41d0501315e</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2027-01-01 11:36:51</sys_updated_on></par_dashboard_canvas></record_update>]]></payload>
+<payload_hash>-1068397339</payload_hash>
+<remote_update_set display_value="TM_S3_US303_Dashboard_v1">8b8c8689c3e5df90ddcbd41d0501310d</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2027-01-01 11:45:37</sys_created_on>
+<sys_id>078c8689c3e5df90ddcbd41d0501310e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2d109d33c0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2027-01-01 11:45:37</sys_updated_on>
+<table/>
+<target_name/>
+<type>PAR Dashboard Page Canvas</type>
+<update_domain>global</update_domain>
+<update_guid>3e8a4a85a7e5df909c49d8c7da064561</update_guid>
+<update_guid_history>3e8a4a85a7e5df909c49d8c7da064561:-1068397339</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</application>
+<category>customer</category>
+<comments/>
+<name>par_dashboard_tab_be8a4a85c3e5df90ddcbd41d05013163</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_tab"><par_dashboard_tab action="INSERT_OR_UPDATE"><active>true</active><background_color/><dashboard display_value="Travel Manager Dashboard">6e8a4685c3e5df90ddcbd41d050131c5</dashboard><name>New Tab 3</name><order>0</order><sys_class_name>par_dashboard_tab</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2027-01-01 11:36:51</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>be8a4a85c3e5df90ddcbd41d05013163</sys_id><sys_mod_count>0</sys_mod_count><sys_name>New Tab 3</sys_name><sys_overrides/><sys_package display_value="Travel Management" source="x_2348740_travel_0">897da1b6c35d9f50ddcbd41d05013151</sys_package><sys_policy/><sys_scope display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</sys_scope><sys_update_name>par_dashboard_tab_be8a4a85c3e5df90ddcbd41d05013163</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2027-01-01 11:36:51</sys_updated_on></par_dashboard_tab></record_update>]]></payload>
+<payload_hash>-543754742</payload_hash>
+<remote_update_set display_value="TM_S3_US303_Dashboard_v1">8b8c8689c3e5df90ddcbd41d0501310d</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2027-01-01 11:45:37</sys_created_on>
+<sys_id>0b8c8689c3e5df90ddcbd41d0501310f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2d109d36f0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2027-01-01 11:45:37</sys_updated_on>
+<table/>
+<target_name>New Tab 3</target_name>
+<type>PAR Dashboard Tab</type>
+<update_domain>global</update_domain>
+<update_guid>b68a4a85c8e5df90b73cd040a2e21467</update_guid>
+<update_guid_history>b68a4a85c8e5df90b73cd040a2e21467:-543754742</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</application>
+<category>customer</category>
+<comments/>
+<name>par_dashboard_widget_866bc209c3e5df90ddcbd41d050131ec</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget"><par_dashboard_widget action="INSERT_OR_UPDATE"><canvas display_value="">368a4a85c3e5df90ddcbd41d05013169</canvas><component display_value="Vertical bar">23051643b7e03010097cb81cde11a910</component><component_props>{"chartVariation":"stacked","yAxisPosition":"bottom","yAxisShowGrid":true,"xAxisWrapLabels":false,"xAxisMaxLabelSize":100,"showClosestSeriesOnHover":true,"xAxisTruncationType":"end","yAxisStyle":"clean","showLegend":true,"showLegendValue":false,"legendPosition":"bottom","legendHorizontalAlignment":"center","legendExpandToFit":false,"showDataLabels":false,"dataLabelPosition":"middle","showStackedValues":"none","showOverlappingLabels":false,"showPercentageOfTotalInTooltip":true,"yAxisHidden":false,"xAxisHidden":false,"newReporting":false,"enableAddZerosAtApi":true,"additionalGroupByConfig":[],"showHeader":true,"supportsTableView":true,"showTotalAggregate":false,"showSubAggregate":false,"showFirstGroupAggregate":false,"showSecondGroupAggregate":false,"hideMatrixAggregate":false,"lineClamp":1,"headerTitleAlignment":"start","wrapTitle":false,"showHeaderSeparator":false,"contextMenuActions":[],"headingLevel":2,"showBorder":true,"bareBorder":false,"telemetry":null,"showDataPassthrough":false,"showAdditionalGroupBySelector":false,"allowAdditionalGroupByPerMetric":false,"sortByOrder":"desc","showChange":false,"showChangePercentage":false,"showTarget":false,"showForecast":false,"showForecastRange":false,"showTrend":false,"showConfidenceBand":false,"showGapPercentage":false,"showSparkline":false,"showMetricLabel":false,"showThreshold":false,"showComment":false,"followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableClickAndStay":false,"showDataTable":false,"enableCustomEmptyState":false,"emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","hideDevSettings":false,"configPropModifiers":{},"showMaximumRange":false,"allowChangeDateRange":false,"showDateRangeByDefault":false,"applyDateRange":false,"numberOfPeriods":3,"showAbsolutePeriod":false,"autoAggregatePeriods":false,"scoreType":null,"showChangeFrom":"previous","useCurrentDateForEnd":false,"periodOverPeriod":false,"period":"M","useDataCache":false,"cacheExpirationTime":0,"showCacheTime":true,"showExtendedErrorMessages":true,"dateFormat":"default","showRefresh":true,"showExportOptions":true,"showFilterAsSeparateSeries":false,"userInfo":"@context.session.user","colors":{},"filterConfigurations":"@state.parFilters","description":"Estimated Cost by Travel Type","componentId":"6a0bb81278ef88","filterPerMetric":[],"sortBy":"value","configVersion":"30.1.2","rangesConfig":{},"colorConfig":{"type":"default"},"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"Travel Request","sourceType":"table","tableOrViewName":"x_2348740_travel_0_travel_request","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV4XzIzNDg3NDBfdHJhdmVsXzBfdHJhdmVsX3JlcXVlc3QxNzk4ODAxOTUwMTM5","dataCategories":["trend","group","simple"]}],"groupBy":[{"groupBy":[{"dataSource":"dGFibGV4XzIzNDg3NDBfdHJhdmVsXzBfdHJhdmVsX3JlcXVlc3QxNzk4ODAxOTUwMTM5","groupByField":"travel_type","isRange":false,"isChoice":true,"isPaBucket":false}],"maxNumberOfGroups":10,"numberOfGroupsBasedOn":"NO_OF_GROUP_BASED_ON_PER_METRIC","showOthers":false,"disableRanges":false}],"metrics":[{"dataSource":"dGFibGV4XzIzNDg3NDBfdHJhdmVsXzBfdHJhdmVsX3JlcXVlc3QxNzk4ODAxOTUwMTM5","id":"1e109a99-6edd-4a34-a7de-050d10348eb6","aggregateFunction":"SUM","axisId":"primary","aggregateField":"estimated_cost","numberFormat":{"customFormat":false}}]}</component_props><h>12</h><name>Estimated Cost by Travel Type</name><required_translations>[{"comment":"","code":"PAR_DASHBOARD.368a4a85c3e5df90ddcbd41d05013169.866bc209c3e5df90ddcbd41d050131ec","message":"Travel Request"},{"comment":"","code":"PAR_DASHBOARD.368a4a85c3e5df90ddcbd41d05013169.866bc209c3e5df90ddcbd41d050131ec","message":"Estimated Cost by Travel Type"},{"comment":"","code":"PAR_DASHBOARD.368a4a85c3e5df90ddcbd41d05013169.866bc209c3e5df90ddcbd41d050131ec","message":"No data available."},{"comment":"","code":"PAR_DASHBOARD.368a4a85c3e5df90ddcbd41d05013169.866bc209c3e5df90ddcbd41d050131ec","message":"There are no scores available for the selected criteria. Contact your admin for more info."}]</required_translations><stored_component display_value="Estimated Cost by Travel Type">42c44ac9c3a5df90ddcbd41d050131f4</stored_component><sys_class_name>par_dashboard_widget</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2027-01-01 11:40:38</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>866bc209c3e5df90ddcbd41d050131ec</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Estimated Cost by Travel Type</sys_name><sys_overrides/><sys_package display_value="Travel Management" source="x_2348740_travel_0">897da1b6c35d9f50ddcbd41d05013151</sys_package><sys_policy/><sys_scope display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</sys_scope><sys_update_name>par_dashboard_widget_866bc209c3e5df90ddcbd41d050131ec</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2027-01-01 11:40:38</sys_updated_on><visualization/><w>12</w><widget_props/><x>12</x><y>0</y></par_dashboard_widget></record_update>]]></payload>
+<payload_hash>346943298</payload_hash>
+<remote_update_set display_value="TM_S3_US303_Dashboard_v1">8b8c8689c3e5df90ddcbd41d0501310d</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2027-01-01 11:45:37</sys_created_on>
+<sys_id>0f8c8689c3e5df90ddcbd41d05013110</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2d10d47cd0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2027-01-01 11:45:37</sys_updated_on>
+<table/>
+<target_name>Estimated Cost by Travel Type</target_name>
+<type>PAR Dashboard Widget</type>
+<update_domain>global</update_domain>
+<update_guid>466bc209f0e5df90c129acee011cd2ef</update_guid>
+<update_guid_history>466bc209f0e5df90c129acee011cd2ef:346943298</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</application>
+<category>customer</category>
+<comments/>
+<name>par_dashboard_widget_ce6bc209c3e5df90ddcbd41d050131f0</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget"><par_dashboard_widget action="INSERT_OR_UPDATE"><canvas display_value="">368a4a85c3e5df90ddcbd41d05013169</canvas><component display_value="Donut">a2b0596cec6b9d49dd1ff9bf76b5084b</component><component_props>{"showDataLabels":true,"dataLabelsType":"both","truncationType":"end","showRegister":true,"registerPosition":"bottom","registerOrientation":"horizontal","showRegisterOnSameLine":false,"showRegisterValue":false,"legendHorizontalAlignment":"center","legendExpandToFit":false,"showRegisterPercentage":false,"showPercentageOfTotalInTooltip":true,"newReporting":false,"enableAddZerosAtApi":true,"additionalGroupByConfig":[],"showHeader":true,"supportsTableView":true,"showTotalAggregate":false,"showSubAggregate":false,"showFirstGroupAggregate":false,"showSecondGroupAggregate":false,"hideMatrixAggregate":false,"lineClamp":1,"headerTitleAlignment":"start","wrapTitle":false,"showHeaderSeparator":false,"contextMenuActions":[],"headingLevel":2,"showBorder":true,"bareBorder":false,"telemetry":null,"showDataPassthrough":false,"showAdditionalGroupBySelector":false,"allowAdditionalGroupByPerMetric":false,"sortByOrder":"desc","showChange":false,"showChangePercentage":false,"showTarget":false,"showForecast":false,"showForecastRange":false,"showTrend":false,"showConfidenceBand":false,"showGapPercentage":false,"showSparkline":false,"showMetricLabel":false,"showThreshold":false,"showComment":false,"followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableClickAndStay":false,"showDataTable":false,"enableCustomEmptyState":false,"emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","hideDevSettings":false,"configPropModifiers":{},"showMaximumRange":false,"allowChangeDateRange":false,"showDateRangeByDefault":false,"applyDateRange":false,"numberOfPeriods":3,"showAbsolutePeriod":false,"autoAggregatePeriods":false,"scoreType":null,"showChangeFrom":"previous","useCurrentDateForEnd":false,"periodOverPeriod":false,"period":"M","useDataCache":false,"cacheExpirationTime":0,"showCacheTime":true,"showExtendedErrorMessages":true,"dateFormat":"default","showRefresh":true,"showExportOptions":true,"showFilterAsSeparateSeries":false,"userInfo":"@context.session.user","colors":{},"filterConfigurations":[],"description":"Travel Requests by State","componentId":"c6e86cb990deb","filterPerMetric":[],"sortBy":"value","configVersion":"30.1.2","showTotalValue":false,"rangesConfig":{},"colorConfig":{"type":"default"},"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"Travel Request","sourceType":"table","tableOrViewName":"x_2348740_travel_0_travel_request","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV4XzIzNDg3NDBfdHJhdmVsXzBfdHJhdmVsX3JlcXVlc3QxNzk4ODAxODMzNjQ0","dataCategories":["trend","group","simple"]}],"groupBy":[{"groupBy":[{"dataSource":"dGFibGV4XzIzNDg3NDBfdHJhdmVsXzBfdHJhdmVsX3JlcXVlc3QxNzk4ODAxODMzNjQ0","groupByField":"state","isRange":false,"isChoice":true,"isPaBucket":false}],"maxNumberOfGroups":10,"numberOfGroupsBasedOn":"NO_OF_GROUP_BASED_ON_PER_METRIC","showOthers":false,"disableRanges":false}],"metrics":[{"dataSource":"dGFibGV4XzIzNDg3NDBfdHJhdmVsXzBfdHJhdmVsX3JlcXVlc3QxNzk4ODAxODMzNjQ0","id":"ca37be03-f6e2-457d-993d-cabd1e67e23d","aggregateFunction":"COUNT","numberFormat":{"customFormat":false},"axisId":"primary"}]}</component_props><h>12</h><name>Travel Requests by State</name><required_translations>[{"comment":"","code":"PAR_DASHBOARD.368a4a85c3e5df90ddcbd41d05013169.ce6bc209c3e5df90ddcbd41d050131f0","message":"Travel Request"},{"comment":"","code":"PAR_DASHBOARD.368a4a85c3e5df90ddcbd41d05013169.ce6bc209c3e5df90ddcbd41d050131f0","message":"Travel Requests by State"},{"comment":"","code":"PAR_DASHBOARD.368a4a85c3e5df90ddcbd41d05013169.ce6bc209c3e5df90ddcbd41d050131f0","message":"No data available."},{"comment":"","code":"PAR_DASHBOARD.368a4a85c3e5df90ddcbd41d05013169.ce6bc209c3e5df90ddcbd41d050131f0","message":"There are no scores available for the selected criteria. Contact your admin for more info."}]</required_translations><stored_component display_value="Travel Requests by State">be148249c3a5df90ddcbd41d0501314d</stored_component><sys_class_name>par_dashboard_widget</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2027-01-01 11:40:38</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>ce6bc209c3e5df90ddcbd41d050131f0</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Travel Requests by State</sys_name><sys_overrides/><sys_package display_value="Travel Management" source="x_2348740_travel_0">897da1b6c35d9f50ddcbd41d05013151</sys_package><sys_policy/><sys_scope display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</sys_scope><sys_update_name>par_dashboard_widget_ce6bc209c3e5df90ddcbd41d050131f0</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2027-01-01 11:40:38</sys_updated_on><visualization/><w>12</w><widget_props/><x>0</x><y>0</y></par_dashboard_widget></record_update>]]></payload>
+<payload_hash>1194894236</payload_hash>
+<remote_update_set display_value="TM_S3_US303_Dashboard_v1">8b8c8689c3e5df90ddcbd41d0501310d</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2027-01-01 11:45:37</sys_created_on>
+<sys_id>438c8689c3e5df90ddcbd41d05013111</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2d10d48030000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2027-01-01 11:45:37</sys_updated_on>
+<table/>
+<target_name>Travel Requests by State</target_name>
+<type>PAR Dashboard Widget</type>
+<update_domain>global</update_domain>
+<update_guid>0e6bc20974e5df902f5fc56801e43af3</update_guid>
+<update_guid_history>0e6bc20974e5df902f5fc56801e43af3:1194894236</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</application>
+<category>customer</category>
+<comments/>
+<name>par_dashboard_permission_228a4685c3e5df90ddcbd41d050131ca</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_permission"><par_dashboard_permission action="INSERT_OR_UPDATE"><can_read>true</can_read><can_share>true</can_share><can_write>true</can_write><dashboard display_value="Travel Manager Dashboard">6e8a4685c3e5df90ddcbd41d050131c5</dashboard><group/><owner>true</owner><role/><sys_class_name>par_dashboard_permission</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2027-01-01 11:36:51</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>228a4685c3e5df90ddcbd41d050131ca</sys_id><sys_mod_count>0</sys_mod_count><sys_name>6e8a4685c3e5df90ddcbd41d050131c5</sys_name><sys_overrides/><sys_package display_value="Travel Management" source="x_2348740_travel_0">897da1b6c35d9f50ddcbd41d05013151</sys_package><sys_policy/><sys_scope display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</sys_scope><sys_update_name>par_dashboard_permission_228a4685c3e5df90ddcbd41d050131ca</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2027-01-01 11:36:51</sys_updated_on><user display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</user></par_dashboard_permission></record_update>]]></payload>
+<payload_hash>-245500051</payload_hash>
+<remote_update_set display_value="TM_S3_US303_Dashboard_v1">8b8c8689c3e5df90ddcbd41d0501310d</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2027-01-01 11:45:37</sys_created_on>
+<sys_id>4b8c8689c3e5df90ddcbd41d0501310e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2d109d2400000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2027-01-01 11:45:37</sys_updated_on>
+<table/>
+<target_name>6e8a4685c3e5df90ddcbd41d050131c5</target_name>
+<type>PAR Dashboard Permission</type>
+<update_domain>global</update_domain>
+<update_guid>ee8a4a8567e5df90070df4b798b7bb4d</update_guid>
+<update_guid_history>ee8a4a8567e5df90070df4b798b7bb4d:-245500051</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</application>
+<category>customer</category>
+<comments/>
+<name>par_dashboard_user_metadata_6e8a4a85c3e5df90ddcbd41d0501314f</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_user_metadata"><par_dashboard_user_metadata action="INSERT_OR_UPDATE"><background_color/><cache_expiration_time>24</cache_expiration_time><card_bg_image/><created_by_user display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</created_by_user><created_on>2027-01-01 11:36:51</created_on><dashboard display_value="Travel Manager Dashboard">6e8a4685c3e5df90ddcbd41d050131c5</dashboard><edit_locked/><enable_data_cache>false</enable_data_cache><include_custom_insights>true</include_custom_insights><include_insight_sentiment>true</include_insight_sentiment><include_key_contributors>true</include_key_contributors><include_kpi_signals>true</include_kpi_signals><include_predictive_target>true</include_predictive_target><include_predictive_thresholds>true</include_predictive_thresholds><include_process_mining>true</include_process_mining><include_severity>true</include_severity><include_target>true</include_target><include_thresholds>true</include_thresholds><include_trends>true</include_trends><include_widget_notification>true</include_widget_notification><last_deactivated_on/><last_updated_on>2027-01-01 11:40:57</last_updated_on><po_project_id_list>[]</po_project_id_list><refresh_information>false</refresh_information><refresh_interval>-1</refresh_interval><requested_by_user/><schedule_repetition>false</schedule_repetition><show_ai_insights_panel>true</show_ai_insights_panel><show_ai_summary>true</show_ai_summary><show_insights_panel>true</show_insights_panel><sys_class_name>par_dashboard_user_metadata</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2027-01-01 11:36:51</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>6e8a4a85c3e5df90ddcbd41d0501314f</sys_id><sys_mod_count>3</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Travel Management" source="x_2348740_travel_0">897da1b6c35d9f50ddcbd41d05013151</sys_package><sys_policy/><sys_scope display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</sys_scope><sys_update_name>par_dashboard_user_metadata_6e8a4a85c3e5df90ddcbd41d0501314f</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2027-01-01 11:40:57</sys_updated_on><updated_by_user display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</updated_by_user><use_custom_tab_colors>false</use_custom_tab_colors><widgets_margin>$now-global-space--sm</widgets_margin></par_dashboard_user_metadata></record_update>]]></payload>
+<payload_hash>-1579804405</payload_hash>
+<remote_update_set display_value="TM_S3_US303_Dashboard_v1">8b8c8689c3e5df90ddcbd41d0501310d</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2027-01-01 11:45:37</sys_created_on>
+<sys_id>4f8c8689c3e5df90ddcbd41d0501310f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2d10d93b20000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2027-01-01 11:45:37</sys_updated_on>
+<table/>
+<target_name/>
+<type>PAR Dashboard Metadata</type>
+<update_domain>global</update_domain>
+<update_guid>767b460995e5df905fdcdbe39118d407</update_guid>
+<update_guid_history>767b460995e5df905fdcdbe39118d407:-1579804405,ee6b46c582e5df902e59e1ad985c94af:538665576,c26bc2095de5df90d4587cac544553ff:999229721,f28a4a85ebe5df902e2b1bf1eafc1957:-1979554069</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</application>
+<category>customer</category>
+<comments/>
+<name>par_dashboard_visibility_368a4a85c3e5df90ddcbd41d0501316d</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_visibility"><par_dashboard_visibility action="INSERT_OR_UPDATE"><dashboard display_value="Travel Manager Dashboard">6e8a4685c3e5df90ddcbd41d050131c5</dashboard><experience display_value="Platform Analytics">08c73d60537101100834ddeeff7b1287</experience><sys_class_name>par_dashboard_visibility</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2027-01-01 11:36:51</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>368a4a85c3e5df90ddcbd41d0501316d</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Travel Management" source="x_2348740_travel_0">897da1b6c35d9f50ddcbd41d05013151</sys_package><sys_policy/><sys_scope display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</sys_scope><sys_update_name>par_dashboard_visibility_368a4a85c3e5df90ddcbd41d0501316d</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2027-01-01 11:36:51</sys_updated_on></par_dashboard_visibility></record_update>]]></payload>
+<payload_hash>-847411155</payload_hash>
+<remote_update_set display_value="TM_S3_US303_Dashboard_v1">8b8c8689c3e5df90ddcbd41d0501310d</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2027-01-01 11:45:37</sys_created_on>
+<sys_id>838c8689c3e5df90ddcbd41d05013110</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2d109d3cc0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2027-01-01 11:45:37</sys_updated_on>
+<table/>
+<target_name/>
+<type>PAR Dashboard Visibility</type>
+<update_domain>global</update_domain>
+<update_guid>7a8a4a8568e5df90750e9d66951d1370</update_guid>
+<update_guid_history>7a8a4a8568e5df90750e9d66951d1370:-847411155</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</application>
+<category>customer</category>
+<comments/>
+<name>sys_metadata_link_768a4a85c3e5df90ddcbd41d05013159</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_metadata_link"&gt;&lt;sys_metadata_link action="INSERT_OR_UPDATE"&gt;&lt;directory&gt;update&lt;/directory&gt;&lt;documentkey&gt;6e8a4a85c3e5df90ddcbd41d0501314f&lt;/documentkey&gt;&lt;payload&gt;&lt;![CDATA[&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="par_dashboard_user_metadata"&gt;&lt;par_dashboard_user_metadata action="INSERT_OR_UPDATE"&gt;&lt;background_color/&gt;&lt;cache_expiration_time&gt;0&lt;/cache_expiration_time&gt;&lt;card_bg_image/&gt;&lt;created_by_user display_value="System Administrator"&gt;6816f79cc0a8016401c5a33be04be441&lt;/created_by_user&gt;&lt;created_on&gt;2027-01-01 11:36:51&lt;/created_on&gt;&lt;dashboard display_value="Travel Manager Dashboard"&gt;6e8a4685c3e5df90ddcbd41d050131c5&lt;/dashboard&gt;&lt;edit_locked/&gt;&lt;enable_data_cache&gt;false&lt;/enable_data_cache&gt;&lt;include_custom_insights&gt;true&lt;/include_custom_insights&gt;&lt;include_insight_sentiment&gt;true&lt;/include_insight_sentiment&gt;&lt;include_key_contributors&gt;true&lt;/include_key_contributors&gt;&lt;include_kpi_signals&gt;true&lt;/include_kpi_signals&gt;&lt;include_predictive_target&gt;true&lt;/include_predictive_target&gt;&lt;include_predictive_thresholds&gt;true&lt;/include_predictive_thresholds&gt;&lt;include_process_mining&gt;true&lt;/include_process_mining&gt;&lt;include_severity&gt;true&lt;/include_severity&gt;&lt;include_target&gt;true&lt;/include_target&gt;&lt;include_thresholds&gt;true&lt;/include_thresholds&gt;&lt;include_trends&gt;true&lt;/include_trends&gt;&lt;include_widget_notification&gt;true&lt;/include_widget_notification&gt;&lt;last_deactivated_on/&gt;&lt;last_updated_on&gt;2027-01-01 11:36:51&lt;/last_updated_on&gt;&lt;po_project_id_list/&gt;&lt;refresh_information&gt;false&lt;/refresh_information&gt;&lt;refresh_interval/&gt;&lt;requested_by_user/&gt;&lt;schedule_repetition&gt;false&lt;/schedule_repetition&gt;&lt;show_ai_insights_panel&gt;true&lt;/show_ai_insights_panel&gt;&lt;show_ai_summary&gt;true&lt;/show_ai_summary&gt;&lt;show_insights_panel&gt;true&lt;/show_insights_panel&gt;&lt;sys_class_name&gt;par_dashboard_user_metadata&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2027-01-01 11:36:51&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;6e8a4a85c3e5df90ddcbd41d0501314f&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Travel Management" source="x_2348740_travel_0"&gt;897da1b6c35d9f50ddcbd41d05013151&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Travel Management"&gt;897da1b6c35d9f50ddcbd41d05013151&lt;/sys_scope&gt;&lt;sys_update_name&gt;par_dashboard_user_metadata_6e8a4a85c3e5df90ddcbd41d0501314f&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2027-01-01 11:36:51&lt;/sys_updated_on&gt;&lt;updated_by_user display_value="System Administrator"&gt;6816f79cc0a8016401c5a33be04be441&lt;/updated_by_user&gt;&lt;use_custom_tab_colors&gt;false&lt;/use_custom_tab_colors&gt;&lt;widgets_margin&gt;$now-global-space--sm&lt;/widgets_margin&gt;&lt;/par_dashboard_user_metadata&gt;&lt;/record_update&gt;]]&gt;&lt;/payload&gt;&lt;sys_class_name&gt;sys_metadata_link&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2027-01-01 11:36:51&lt;/sys_created_on&gt;&lt;sys_id&gt;768a4a85c3e5df90ddcbd41d05013159&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_package display_value="Travel Management" source="x_2348740_travel_0"&gt;897da1b6c35d9f50ddcbd41d05013151&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Travel Management"&gt;897da1b6c35d9f50ddcbd41d05013151&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_metadata_link_768a4a85c3e5df90ddcbd41d05013159&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2027-01-01 11:36:51&lt;/sys_updated_on&gt;&lt;tablename&gt;par_dashboard_user_metadata&lt;/tablename&gt;&lt;/sys_metadata_link&gt;&lt;/record_update&gt;</payload>
+<payload_hash>964471769</payload_hash>
+<remote_update_set display_value="TM_S3_US303_Dashboard_v1">8b8c8689c3e5df90ddcbd41d0501310d</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2027-01-01 11:45:37</sys_created_on>
+<sys_id>878c8689c3e5df90ddcbd41d05013111</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2d109d3080000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2027-01-01 11:45:37</sys_updated_on>
+<table/>
+<target_name/>
+<type>Metadata Snapshot</type>
+<update_domain>global</update_domain>
+<update_guid>ba8a4a8541e5df90632a5fa394d0355c</update_guid>
+<update_guid_history>ba8a4a8541e5df90632a5fa394d0355c:964471769</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</application>
+<category>customer</category>
+<comments/>
+<name>par_dashboard_permission_727b4609c3e5df90ddcbd41d05013109</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_permission"><par_dashboard_permission action="INSERT_OR_UPDATE"><can_read>true</can_read><can_share>false</can_share><can_write>false</can_write><dashboard display_value="Travel Manager Dashboard">6e8a4685c3e5df90ddcbd41d050131c5</dashboard><group/><owner>false</owner><role display_value="x_2348740_travel_0.travel_approver" name="x_2348740_travel_0.travel_approver">2433f1b2c39d9f50ddcbd41d05013133</role><sys_class_name>par_dashboard_permission</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2027-01-01 11:40:57</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>727b4609c3e5df90ddcbd41d05013109</sys_id><sys_mod_count>0</sys_mod_count><sys_name>6e8a4685c3e5df90ddcbd41d050131c5</sys_name><sys_overrides/><sys_package display_value="Travel Management" source="x_2348740_travel_0">897da1b6c35d9f50ddcbd41d05013151</sys_package><sys_policy/><sys_scope display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</sys_scope><sys_update_name>par_dashboard_permission_727b4609c3e5df90ddcbd41d05013109</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2027-01-01 11:40:57</sys_updated_on><user/></par_dashboard_permission></record_update>]]></payload>
+<payload_hash>-1252854895</payload_hash>
+<remote_update_set display_value="TM_S3_US303_Dashboard_v1">8b8c8689c3e5df90ddcbd41d0501310d</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2027-01-01 11:45:37</sys_created_on>
+<sys_id>8f8c8689c3e5df90ddcbd41d0501310e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2d10d93ce0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2027-01-01 11:45:37</sys_updated_on>
+<table/>
+<target_name>6e8a4685c3e5df90ddcbd41d050131c5</target_name>
+<type>PAR Dashboard Permission</type>
+<update_domain>global</update_domain>
+<update_guid>ba7b86097be5df905ffa5d5119278810</update_guid>
+<update_guid_history>ba7b86097be5df905ffa5d5119278810:-1252854895</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</application>
+<category>customer</category>
+<comments/>
+<name>par_dashboard_permission_7a7b0609c3e5df90ddcbd41d050131ff</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_permission"><par_dashboard_permission action="INSERT_OR_UPDATE"><can_read>true</can_read><can_share>false</can_share><can_write>false</can_write><dashboard display_value="Travel Manager Dashboard">6e8a4685c3e5df90ddcbd41d050131c5</dashboard><group/><owner>false</owner><role display_value="x_2348740_travel_0.travel_admin" name="x_2348740_travel_0.travel_admin">e55339b2c39d9f50ddcbd41d050131ec</role><sys_class_name>par_dashboard_permission</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2027-01-01 11:40:57</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>7a7b0609c3e5df90ddcbd41d050131ff</sys_id><sys_mod_count>0</sys_mod_count><sys_name>6e8a4685c3e5df90ddcbd41d050131c5</sys_name><sys_overrides/><sys_package display_value="Travel Management" source="x_2348740_travel_0">897da1b6c35d9f50ddcbd41d05013151</sys_package><sys_policy/><sys_scope display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</sys_scope><sys_update_name>par_dashboard_permission_7a7b0609c3e5df90ddcbd41d050131ff</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2027-01-01 11:40:57</sys_updated_on><user/></par_dashboard_permission></record_update>]]></payload>
+<payload_hash>1516880092</payload_hash>
+<remote_update_set display_value="TM_S3_US303_Dashboard_v1">8b8c8689c3e5df90ddcbd41d0501310d</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2027-01-01 11:45:37</sys_created_on>
+<sys_id>c38c8689c3e5df90ddcbd41d0501310f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2d10d93890000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2027-01-01 11:45:37</sys_updated_on>
+<table/>
+<target_name>6e8a4685c3e5df90ddcbd41d050131c5</target_name>
+<type>PAR Dashboard Permission</type>
+<update_domain>global</update_domain>
+<update_guid>767b460997e5df902b9c789afff99902</update_guid>
+<update_guid_history>767b460997e5df902b9c789afff99902:1516880092</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</application>
+<category>customer</category>
+<comments/>
+<name>par_dashboard_widget_426bc209c3e5df90ddcbd41d050131cc</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget"><par_dashboard_widget action="INSERT_OR_UPDATE"><canvas display_value="">368a4a85c3e5df90ddcbd41d05013169</canvas><component display_value="Donut">a2b0596cec6b9d49dd1ff9bf76b5084b</component><component_props>{"showDataLabels":true,"dataLabelsType":"both","truncationType":"end","showRegister":true,"registerPosition":"bottom","registerOrientation":"horizontal","showRegisterOnSameLine":false,"showRegisterValue":false,"legendHorizontalAlignment":"center","legendExpandToFit":false,"showRegisterPercentage":false,"showPercentageOfTotalInTooltip":true,"newReporting":false,"enableAddZerosAtApi":true,"additionalGroupByConfig":[],"showHeader":true,"supportsTableView":true,"showTotalAggregate":false,"showSubAggregate":false,"showFirstGroupAggregate":false,"showSecondGroupAggregate":false,"hideMatrixAggregate":false,"lineClamp":1,"headerTitleAlignment":"start","wrapTitle":false,"showHeaderSeparator":false,"contextMenuActions":[],"headingLevel":2,"showBorder":true,"bareBorder":false,"telemetry":null,"showDataPassthrough":false,"showAdditionalGroupBySelector":false,"allowAdditionalGroupByPerMetric":false,"sortByOrder":"desc","showChange":false,"showChangePercentage":false,"showTarget":false,"showForecast":false,"showForecastRange":false,"showTrend":false,"showConfidenceBand":false,"showGapPercentage":false,"showSparkline":false,"showMetricLabel":false,"showThreshold":false,"showComment":false,"followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":false,"enableDrilldown":true,"enableClickAndStay":false,"showDataTable":false,"enableCustomEmptyState":false,"emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","hideDevSettings":false,"configPropModifiers":{},"showMaximumRange":false,"allowChangeDateRange":false,"showDateRangeByDefault":false,"applyDateRange":false,"numberOfPeriods":3,"showAbsolutePeriod":false,"autoAggregatePeriods":false,"scoreType":null,"showChangeFrom":"previous","useCurrentDateForEnd":false,"periodOverPeriod":false,"period":"M","useDataCache":false,"cacheExpirationTime":0,"showCacheTime":true,"showExtendedErrorMessages":true,"dateFormat":"default","showRefresh":true,"showExportOptions":true,"showFilterAsSeparateSeries":false,"userInfo":"@context.session.user","colors":{},"filterConfigurations":[],"description":"Travel Approval SLA Status","componentId":"b91443bb88a1a","filterPerMetric":[],"sortBy":"value","configVersion":"30.1.2","showTotalValue":false,"rangesConfig":{},"colorConfig":{"type":"default"},"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"Task SLA","sourceType":"table","tableOrViewName":"task_sla","filterQuery":"sla=5bc735bfc3519790ddcbd41d0501310d","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV0YXNrX3NsYTE3OTg4MDI2ODM5ODE=","dataCategories":["trend","group","simple"]}],"groupBy":[{"groupBy":[{"dataSource":"dGFibGV0YXNrX3NsYTE3OTg4MDI2ODM5ODE=","groupByField":"stage","isRange":false,"isChoice":true,"isPaBucket":false}],"maxNumberOfGroups":10,"numberOfGroupsBasedOn":"NO_OF_GROUP_BASED_ON_PER_METRIC","showOthers":false,"disableRanges":false}],"metrics":[{"dataSource":"dGFibGV0YXNrX3NsYTE3OTg4MDI2ODM5ODE=","id":"89e4f074-3472-44bf-a45b-f8c0dc9e0344","aggregateFunction":"COUNT","numberFormat":{"customFormat":false},"axisId":"primary"}]}</component_props><h>12</h><name>Travel Approval SLA Status</name><required_translations>[{"comment":"","code":"PAR_DASHBOARD.368a4a85c3e5df90ddcbd41d05013169.426bc209c3e5df90ddcbd41d050131cc","message":"Task SLA"},{"comment":"","code":"PAR_DASHBOARD.368a4a85c3e5df90ddcbd41d05013169.426bc209c3e5df90ddcbd41d050131cc","message":"Travel Approval SLA Status"},{"comment":"","code":"PAR_DASHBOARD.368a4a85c3e5df90ddcbd41d05013169.426bc209c3e5df90ddcbd41d050131cc","message":"No data available."},{"comment":"","code":"PAR_DASHBOARD.368a4a85c3e5df90ddcbd41d05013169.426bc209c3e5df90ddcbd41d050131cc","message":"There are no scores available for the selected criteria. Contact your admin for more info."}]</required_translations><stored_component display_value="Travel Approval SLA Status">fa474201c3e5df90ddcbd41d0501312b</stored_component><sys_class_name>par_dashboard_widget</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2027-01-01 11:40:38</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>426bc209c3e5df90ddcbd41d050131cc</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Travel Approval SLA Status</sys_name><sys_overrides/><sys_package display_value="Travel Management" source="x_2348740_travel_0">897da1b6c35d9f50ddcbd41d05013151</sys_package><sys_policy/><sys_scope display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</sys_scope><sys_update_name>par_dashboard_widget_426bc209c3e5df90ddcbd41d050131cc</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2027-01-01 11:40:38</sys_updated_on><visualization/><w>12</w><widget_props/><x>0</x><y>0</y></par_dashboard_widget></record_update>]]></payload>
+<payload_hash>1703272850</payload_hash>
+<remote_update_set display_value="TM_S3_US303_Dashboard_v1">8b8c8689c3e5df90ddcbd41d0501310d</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2027-01-01 11:45:37</sys_created_on>
+<sys_id>c78c8689c3e5df90ddcbd41d05013110</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2d10d47960000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2027-01-01 11:45:37</sys_updated_on>
+<table/>
+<target_name>Travel Approval SLA Status</target_name>
+<type>PAR Dashboard Widget</type>
+<update_domain>global</update_domain>
+<update_guid>ca6bc209a7e5df90def47108f1cb11d1</update_guid>
+<update_guid_history>ca6bc209a7e5df90def47108f1cb11d1:1703272850</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</application>
+<category>customer</category>
+<comments/>
+<name>par_dashboard_canvas_368a4a85c3e5df90ddcbd41d05013169</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_canvas"><par_dashboard_canvas action="INSERT_OR_UPDATE"><dashboard display_value="Travel Manager Dashboard">6e8a4685c3e5df90ddcbd41d050131c5</dashboard><dashboard_tab display_value="New Tab 3">be8a4a85c3e5df90ddcbd41d05013163</dashboard_tab><layout>[]</layout><sys_class_name>par_dashboard_canvas</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2027-01-01 11:36:51</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>368a4a85c3e5df90ddcbd41d05013169</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Travel Management" source="x_2348740_travel_0">897da1b6c35d9f50ddcbd41d05013151</sys_package><sys_policy/><sys_scope display_value="Travel Management">897da1b6c35d9f50ddcbd41d05013151</sys_scope><sys_update_name>par_dashboard_canvas_368a4a85c3e5df90ddcbd41d05013169</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2027-01-01 11:36:51</sys_updated_on></par_dashboard_canvas></record_update>]]></payload>
+<payload_hash>-593416316</payload_hash>
+<remote_update_set display_value="TM_S3_US303_Dashboard_v1">8b8c8689c3e5df90ddcbd41d0501310d</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2027-01-01 11:45:37</sys_created_on>
+<sys_id>cf8c8689c3e5df90ddcbd41d0501310d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a2d109d3970000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2027-01-01 11:45:37</sys_updated_on>
+<table/>
+<target_name/>
+<type>PAR Dashboard Page Canvas</type>
+<update_domain>global</update_domain>
+<update_guid>f68a4a852be5df90236f2b1cd9cc996b</update_guid>
+<update_guid_history>f68a4a852be5df90236f2b1cd9cc996b:-593416316</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+</unload>
