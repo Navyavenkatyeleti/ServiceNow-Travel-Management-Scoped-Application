@@ -19,6 +19,20 @@ Delivered iteratively across **3 Agile Sprints** using isolated story-level Upda
 - [Import & Update Set Batching Guide](docs/IMPORT_AND_BATCHING.md)
 - [Troubleshooting Guide](docs/TROUBLESHOOTING.md)
 
+---
+name: Lab Help / Stuck on a Sprint
+about: Report a scope, ACL, Flow Designer, or Service Portal issue while practicing
+title: "[Sprint X - US-XXX] Short summary of issue"
+labels: question
+---
+
+- **PDI Release Family:** (e.g., Zurich / Yokohama / Australia)
+- **Sprint & User Story:** (e.g., Sprint 3 – US-301)
+- **Active Scope & Update Set:** (e.g., Travel Management / TM_S3_US301_RecordProducer_v1)
+- **What happened vs. what you expected:**
+
+---
+
 ```text
 [Service Portal /sp] → Record Producer ("Submit a Travel Request") + Catalog UI Policy
         │
@@ -35,17 +49,6 @@ Delivered iteratively across **3 Agile Sprints** using isolated story-level Upda
    └── Platform Analytics (3 Data Visualizations → Travel Manager Dashboard)
 
 
----
-name: Lab Help / Stuck on a Sprint
-about: Report a scope, ACL, Flow Designer, or Service Portal issue while practicing
-title: "[Sprint X - US-XXX] Short summary of issue"
-labels: question
----
-
-- **PDI Release Family:** (e.g., Zurich / Yokohama / Australia)
-- **Sprint & User Story:** (e.g., Sprint 3 – US-301)
-- **Active Scope & Update Set:** (e.g., Travel Management / TM_S3_US301_RecordProducer_v1)
-- **What happened vs. what you expected:**
 
 - **PDI Release Family:** (e.g., Zurich / Yokohama / Australia)
 - **Sprint & User Story:** (e.g., Sprint 3 – US-301)
